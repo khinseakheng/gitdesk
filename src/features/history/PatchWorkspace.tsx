@@ -303,6 +303,18 @@ export function PatchWorkspace({
     | null
   >(null);
   const patchIsCurrent = result?.requestKey === requestKey;
+  const displayKey = JSON.stringify([
+    repoId,
+    target,
+    base,
+    fileIndex,
+    pathId,
+    staged,
+    ignoreWhitespace,
+    patchRefresh,
+  ]);
+  const lastDisplayKey = useRef(displayKey);
+  const backgroundRefresh = !!result && lastDisplayKey.current === displayKey;
   useEffect(() => {
     back.current?.focus({ preventScroll: true });
   }, []);
@@ -318,6 +330,7 @@ export function PatchWorkspace({
         if (active) {
           const contentChanged = patchContentChanged(lastPatch.current, patch);
           lastPatch.current = patch;
+          lastDisplayKey.current = displayKey;
           setResult({ patch, requestKey });
           if (contentChanged) {
             setCurrentHunk(-1);
@@ -348,6 +361,7 @@ export function PatchWorkspace({
     ignoreWhitespace,
     patchRefresh,
     requestKey,
+    displayKey,
   ]);
   const patch = result && "patch" in result ? result.patch : "";
   const lines = useMemo(
@@ -771,13 +785,16 @@ export function PatchWorkspace({
         role="region"
         aria-label={t("File changes")}
         aria-busy={!patchIsCurrent}
-        data-patch-loading={!patchIsCurrent}
+        data-patch-loading={!patchIsCurrent && !backgroundRefresh}
       >
-        {result && "patch" in result && !patchIsCurrent && (
-          <div className="patch-refresh-notice" role="status">
-            <span>{t("Loading file diff…")}</span>
-          </div>
-        )}
+        {result &&
+          "patch" in result &&
+          !patchIsCurrent &&
+          !backgroundRefresh && (
+            <div className="patch-refresh-notice" role="status">
+              <span>{t("Loading file diff…")}</span>
+            </div>
+          )}
         {unavailable === "conflict" ? (
           <p role="status">
             {t(

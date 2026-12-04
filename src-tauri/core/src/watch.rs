@@ -279,7 +279,10 @@ mod platform {
                     ident: fd as usize,
                     filter: -4,
                     flags: 0x21,
-                    fflags: 0x7f,
+                    // NOTE_ATTRIB includes access-time updates caused by our own reads.
+                    // Content, rename and deletion events remain immediate; periodic
+                    // status inspection picks up metadata-only changes such as chmod.
+                    fflags: 0x77,
                     data: 0,
                     udata: std::ptr::null_mut(),
                 };

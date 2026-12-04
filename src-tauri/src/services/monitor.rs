@@ -130,7 +130,7 @@ pub fn start(state: Arc<AppState>, app: tauri::AppHandle) {
                     continue;
                 }
                 entry.last_refresh = Instant::now();
-                if dirty {
+                if dirty && entry.watch.backend() != "periodic" {
                     if let Ok(mut cache) = state.snapshots.lock() {
                         cache.invalidate_common(&entry.repo.common_dir);
                     }
