@@ -1,38 +1,140 @@
 # GitDesk
 
-An independent, local-first visual Git desktop client. This repository starts the foundation described in [the implementation contract](GitKraken-Codex-Implementation-v2.md); the complete roadmap remains in [the parity ledger](docs/PARITY.md). **M0 is not complete.**
+An independent, local-first visual Git desktop client built with Tauri, Rust, React and TypeScript. Browse commit history, inspect diffs, stage changes and manage branches from one workspace. Native Git runs repository operations; SQLite stores application settings and activity.
 
-Implemented source includes an original React desktop shell, typed repository IPC, a Tauri host, SQLite registry/schema, and a tested native Git core. Browser preview has no repository access. Clone currently downloads objects without checkout; staging, graph history and remote mutation controls are not implemented.
+**GitDesk is under active development.** Features have different implementation and acceptance states; complete GitKraken parity and production readiness are not claimed. The full 93-task roadmap is tracked in [TASKS](docs/TASKS.md) and [PARITY](docs/PARITY.md).
 
-## Development
+## Current capabilities
 
-Requires Node 20.19+ (or a supported newer Node), npm, Rust/Cargo and native Git 2.31+. For the desktop app, also install [Tauri 2 platform prerequisites](https://v2.tauri.app/start/prerequisites/). On Linux that includes WebKitGTK 4.1 development packages.
+- Open and initialize local repositories, browse for folders, and keep recent repositories, favorites and tabs. Clone downloads objects without checking out files.
+- Explore a commit graph with branch and remote labels, author initials, search and configurable columns. Select commits to inspect metadata and changed files.
+- Review unified or split diffs, stage and unstage files, and apply supported hunk or selected-line changes, including text additions and deletions.
+- Compose reviewed commits and amendments; create, switch, rename and delete local branches, and configure upstream tracking.
+- Manage remotes, fetch, pull with fast-forward-only behavior, push branches and manage supported local and remote tag operations.
+- Inspect active Git operations and conflict stages. Review and stage saved text, binary, symlink and deletion resolutions, or select a submodule conflict pointer on supported Unix systems.
+- Customize appearance, scale and graph presentation, and inspect persistent Activity records and recovery warnings.
+
+These are implemented capabilities, not a claim that every platform and edge case is verified. See [PROGRESS](docs/PROGRESS.md) for validation evidence and [conflict support](docs/CONFLICTS.md) for its remaining scope. Conflict reopening code is present, but its latest acceptance work is still in progress.
+
+## Run locally
+
+Install these prerequisites:
+
+- Node.js 22 and npm.
+- Rust/Cargo with `rustfmt` and Clippy.
+- Native Git 2.31 or newer.
+- The [Tauri 2 prerequisites for your platform](https://v2.tauri.app/start/prerequisites/), including WebKitGTK 4.1 development packages on Linux, or the Windows C++ build tools and WebView2 runtime on Windows.
+
+Then install the locked frontend dependencies and launch the desktop app:
 
 ```sh
 npm ci
+npm run desktop
+```
+
+The desktop command starts the Vite development server automatically. Both frontend and Rust lockfiles are checked in; keep them when installing or building.
+
+For a browser-only interface preview:
+
+```sh
 npm run dev
 ```
 
-Run `npm run desktop` to launch native mode. Before the first native build, resolve and review the missing desktop lockfile with `cargo generate-lockfile --manifest-path src-tauri/Cargo.toml`. This requires network access; desktop dependencies have not been compiled in the current environment. The standalone core lockfile is available.
+Open the URL printed by Vite, normally `http://127.0.0.1:1420`. **Browser preview cannot access local repositories or run Git operations.** Use desktop mode to test repository workflows.
+
+The desktop scripts find Cargo on `PATH`, with a fallback to `$CARGO_HOME/bin` or `~/.cargo/bin`. For direct Cargo commands and the native check scripts, ensure Cargo is on `PATH`:
+
+```sh
+export PATH="$HOME/.cargo/bin:$PATH"
+```
+
+## Build a desktop package
+
+Build on the target operating system after installing its Tauri prerequisites:
+
+```sh
+npm run desktop:build
+```
+
+Bundles are written under `src-tauri/target/release/bundle/` in a standard native build.
+
+For a Windows `.exe` installer, run the provided helper in Windows PowerShell from the project directory:
+
+```powershell
+.\scripts\build-windows.ps1
+```
+
+The helper installs locked npm dependencies and builds an NSIS installer in `src-tauri\target\release\bundle\nsis\`. A Linux/WSL build produces a Linux application; use a Windows build environment for this installer workflow. Full Windows/WSL integration remains on the roadmap.
+
+Installer builds still require signing and platform acceptance before they can be treated as production releases.
+
+## Checks
+
+Run the main source, native and UI checks:
 
 ```sh
 npm run check
 npm run check:core
+npm run check:desktop
+npm run test:ui
+```
+
+`check` runs formatting, linting, TypeScript checks and a production frontend build. `check:core` runs Rust formatting, Clippy, tests and a build using cached dependencies in offline mode. `check:desktop` checks the Tauri host and requires native platform libraries. A first build may need network access to populate dependency caches.
+
+The browser suite finds Chromium/Chrome on `PATH` or in a Linux Playwright Chromium cache. Override the executable when needed:
+
+```sh
+GITDESK_CHROMIUM=/path/to/chromium npm run test:ui
+```
+
+Chromium must be permitted to start and use its required sockets. Restricted environments can block it before assertions run; browser checks also do not replace native desktop acceptance.
+
+Additional focused checks are available:
+
+```sh
 npm run test:storage
 npm run test:operations
 npm run test:session
 npm run test:preferences
 npm run check:registry
-GITDESK_CHROMIUM=/path/to/chromium npm run test:ui
-npm run check:desktop
+npm run test:activity
+npm run test:layout
+npm run test:refs
+npm run test:status
+npm run test:commits
+npm run test:tags
 ```
 
-The desktop scripts find Cargo on PATH, then fall back to `$CARGO_HOME/bin` or the default `~/.cargo/bin`; no shell configuration change is required for a standard rustup install. Other Cargo commands still require Cargo on PATH. Storage tests require Python 3's SQLite module. The browser suite uses an installed Chromium binary via CDP pipes and needs no extra npm browser package. Native acceptance tests remain necessary even if browser tests pass.
+Storage checks require Python 3 with SQLite support. Native repository tests use disposable repositories.
 
-The frontend package lock uses exact registry tarballs with integrity hashes. No external service, account or repository upload is required. Credentials are not stored by GitDesk. See [progress and environment blockers](docs/PROGRESS.md) for the exact validation state.
+## Privacy and repository trust
 
-Preferences open from the gear, Ctrl/Cmd+, or Ctrl/Cmd+P → Open Preferences. The new view includes six original palettes, system appearance, reduced motion, scale and a default init branch. Browser preview saves nonsecret preferences locally; the authored native service uses scoped SQLite settings with atomic revision checks. Its desktop integration is still uncompiled in this environment. See [the v2 review](docs/V2-REVIEW.md) and [preferences architecture](docs/ADR/0004-v2-preferences.md) for scope and limits. All 93 contract tasks remain tracked.
+GitDesk requires no application account, analytics service, external AI or repository upload. Remote operations contact the Git server you select and require its permissions and authentication.
 
-When editing the canonical setting or palette JSON, run `python3 scripts/generate-preferences.py`, then the registry and preference checks. Generated files are checked in so startup and the core build do not require a runtime generator.
+Repositories are treated as untrusted. Repository hooks, filters and tools are restricted; trust does not enable arbitrary repository code. Supported remote flows can use explicitly permitted system credential helpers or one-attempt HTTPS credentials. GitDesk does not offer persistent password/token storage or complete OS keychain management.
 
-UI tests automatically find Chromium/Chrome on PATH or a Linux Playwright Chromium cache. Set `GITDESK_CHROMIUM` to select a specific executable. Browser startup still requires a host environment that permits Chromium socket operations.
+Mutations use typed native commands and reviewed targets. Existing Git locks are not automatically removed, and Activity recovery warnings require inspecting repository state before retrying. Universal undo is not promised.
+
+## Project structure and roadmap
+
+| Path              | Purpose                                                        |
+| ----------------- | -------------------------------------------------------------- |
+| `src/app/`        | Desktop shell and application coordination                     |
+| `src/features/`   | Graph, diffs, staging, branches, remotes and preferences       |
+| `src/shared/`     | Typed IPC, settings, layout, themes and localization           |
+| `src-tauri/core/` | Native Git runner, parsers and repository operations           |
+| `src-tauri/src/`  | Tauri commands, application state and SQLite storage           |
+| `tests/`          | Frontend behavior, storage and browser checks                  |
+| `docs/`           | Roadmap, implementation evidence, architecture and screenshots |
+
+The integrated terminal, built-in three-way conflict editor, operation continue/abort/skip controls and broader provider integrations are unfinished. Other workflows and platform coverage remain tracked in the full backlog.
+
+- [Implementation contract](GitKraken-Codex-Implementation-v2.md) — current requirements; v1 is preserved for history.
+- [Task checklist](docs/TASKS.md) and [parity ledger](docs/PARITY.md) — complete scope and acceptance gaps.
+- [Progress](docs/PROGRESS.md) — recorded checks, blockers and next work.
+- [Architecture decisions](docs/ADR/) — implementation choices and safety boundaries.
+- [Contribution instructions](AGENTS.md) — sequential implementation and verification requirements.
+
+When editing canonical settings or palette JSON, run `python3 scripts/generate-preferences.py`, followed by the registry and preference checks. Generated files are checked in.
+
+GitDesk uses its own identity and assets. GitKraken documentation is a public workflow reference; this is an independent project.
