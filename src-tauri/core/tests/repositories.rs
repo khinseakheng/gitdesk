@@ -8128,22 +8128,37 @@ fn resolution_real_rename_rename_handles_each_reviewed_path_without_committing()
 }
 
 #[cfg(unix)]
-fn reopen_fixture() -> (Fixture, GitRunner, Repository) {
-    let (fixture, runner, repo) = resolution_fixture();
-    let head = fixture.git(&["rev-parse", "HEAD"]);
-    fs::write(fixture.0.join(".git/MERGE_HEAD"), format!("{head}\n")).unwrap();
+fn reopen_fixture() -> (Fixture, GitRunner, Repository, String) {
+    let (fixture, runner, repo, base, _) = branch_fixture();
+    fixture.git(&["checkout", "-b", "other", &base]);
+    fs::write(fixture.0.join("file"), "other change\n").unwrap();
+    fixture.git(&["add", "file"]);
+    fixture.git(&["commit", "-m", "Other change"]);
+    fixture.git(&["checkout", "main"]);
+    let merge = Command::new("git")
+        .arg("-C")
+        .arg(&fixture.0)
+        .args(["merge", "other"])
+        .env("GIT_CONFIG_GLOBAL", "/dev/null")
+        .env("GIT_CONFIG_NOSYSTEM", "1")
+        .output()
+        .unwrap();
+    assert_eq!(merge.status.code(), Some(1));
+    let original_stages = fixture.git(&["ls-files", "--unmerged", "--", "file"]);
+    assert_eq!(original_stages.lines().count(), 3);
     fs::write(fixture.0.join("file"), "resolved\r\n").unwrap();
     let before = repo.snapshot(&runner).unwrap();
     let index = before.files.iter().position(|f| f.path == b"file").unwrap();
     let review = repo.resolution_review(&runner, &before, index).unwrap();
     repo.mark_conflict_resolved(&runner, &before, index, &review, true)
         .unwrap();
-    (fixture, runner, repo)
+    assert!(fixture.git(&["ls-files", "--unmerged"]).is_empty());
+    (fixture, runner, repo, original_stages)
 }
 #[cfg(unix)]
 #[test]
 fn reopen_conflict_restores_stages_and_retains_staged_blob_without_touching_work() {
-    let (fixture, runner, repo) = reopen_fixture();
+    let (fixture, runner, repo, original_stages) = reopen_fixture();
     fs::write(fixture.0.join("neighbor"), "keep staged\n").unwrap();
     fixture.git(&["add", "neighbor"]);
     let neighbor = fixture.git(&["rev-parse", ":neighbor"]);
@@ -8165,6 +8180,14 @@ fn reopen_conflict_restores_stages_and_retains_staged_blob_without_touching_work
         .is_err());
     repo.reopen_conflict(&runner, &before, 0, &review, true)
         .unwrap();
+    assert_eq!(
+        fixture.git(&["ls-files", "--unmerged", "--", "file"]),
+        original_stages
+    );
+    assert_eq!(
+        fixture.git(&["rev-parse", "MERGE_HEAD"]),
+        fixture.git(&["rev-parse", "other"])
+    );
     assert_eq!(
         fixture.git(&["rev-parse", review.recovery_ref.as_ref().unwrap()]),
         previous
@@ -8190,7 +8213,7 @@ fn reopen_conflict_restores_stages_and_retains_staged_blob_without_touching_work
 #[cfg(unix)]
 #[test]
 fn reopen_conflict_refuses_stale_index_foreign_lock_and_symbolic_recovery_ref() {
-    let (fixture, runner, repo) = reopen_fixture();
+    let (fixture, runner, repo, _) = reopen_fixture();
     let before = repo.snapshot(&runner).unwrap();
     let inventory = repo.reopen_inventory(&runner, &before).unwrap();
     let review = repo
