@@ -23,7 +23,14 @@ Install these prerequisites:
 - Node.js 22 and npm.
 - Rust/Cargo with `rustfmt` and Clippy.
 - Native Git 2.31 or newer.
-- The [Tauri 2 prerequisites for your platform](https://v2.tauri.app/start/prerequisites/), including WebKitGTK 4.1 development packages on Linux, or the Windows C++ build tools and WebView2 runtime on Windows.
+- The [Tauri 2 prerequisites for your platform](https://v2.tauri.app/start/prerequisites/), including Apple Command Line Tools for macOS desktop development, WebKitGTK 4.1 development packages on Linux, or the Windows C++ build tools and WebView2 runtime on Windows.
+
+On macOS with Homebrew, run `xcode-select --install` if the Command Line Tools are missing, then install Node.js and Rust:
+
+```sh
+brew install node@22 rust
+export PATH="$(brew --prefix node@22)/bin:$PATH"
+```
 
 Then install the locked frontend dependencies and launch the desktop app:
 
@@ -81,7 +88,7 @@ npm run test:ui
 
 `check` runs formatting, linting, TypeScript checks and a production frontend build. `check:core` runs Rust formatting, Clippy, tests and a build using cached dependencies in offline mode. `check:desktop` checks the Tauri host and requires native platform libraries. A first build may need network access to populate dependency caches.
 
-The browser suite finds Chromium/Chrome on `PATH` or in a Linux Playwright Chromium cache. Override the executable when needed:
+The browser suite finds Chrome or Chromium in macOS Applications folders, on `PATH` or in a Linux Playwright Chromium cache. Override the executable when needed:
 
 ```sh
 GITDESK_CHROMIUM=/path/to/chromium npm run test:ui
@@ -105,7 +112,7 @@ npm run test:commits
 npm run test:tags
 ```
 
-Storage checks require Python 3 with SQLite support. Native repository tests use disposable repositories.
+Storage checks require Python 3 linked against SQLite 3.38 or newer. On macOS, use a recent Homebrew Python or equivalent if the system Python has an older SQLite. Native repository tests use disposable repositories.
 
 ## Privacy and repository trust
 

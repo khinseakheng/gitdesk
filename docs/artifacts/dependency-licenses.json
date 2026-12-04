@@ -616,7 +616,7 @@
     },
     {
       "name": "@tauri-apps/api",
-      "version": "2.12.5",
+      "version": "2.13.0",
       "license": "Apache-2.0 OR MIT",
       "development": false,
       "optional": false

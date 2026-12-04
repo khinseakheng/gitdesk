@@ -1,5 +1,5 @@
 GitDesk dependency notices
-Source lockfile SHA-256: 2b2a76461292eb722dbb36181e7feeed479ecb0ef8118e37e4680f3a1e4c01a5
+Source lockfile SHA-256: f7291329d126a65118988ece6d12c91520e2ff1f2f5e587976248439d81183b5
 Native inventory: Cargo.lock included; license evidence incomplete; see dependency-licenses.json.
 
 ===== @eslint-community/eslint-utils@4.10.1 (MIT) =====
@@ -2207,7 +2207,7 @@ will be liable to anyone for any damages related to this
 software or this license, under any kind of legal claim.***
 
 
-===== @tauri-apps/api@2.12.5 (Apache-2.0 OR MIT) =====
+===== @tauri-apps/api@2.13.0 (Apache-2.0 OR MIT) =====
 LICENSE-APACHE-2.0
 
                                  Apache License

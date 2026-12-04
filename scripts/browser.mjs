@@ -27,6 +27,17 @@ function installedBrowser() {
       if (executable(path)) return path;
     }
   }
+  if (process.platform === "darwin") {
+    for (const directory of [
+      "/Applications",
+      join(homedir(), "Applications"),
+    ]) {
+      for (const name of ["Google Chrome", "Chromium"]) {
+        const path = join(directory, `${name}.app`, "Contents", "MacOS", name);
+        if (executable(path)) return path;
+      }
+    }
+  }
   const cache = join(homedir(), ".cache", "ms-playwright");
   let entries = [];
   if (existsSync(cache))

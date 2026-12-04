@@ -1899,10 +1899,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/%40tauri-apps/api@2.12.5",
+      "bom-ref": "pkg:npm/%40tauri-apps/api@2.13.0",
       "name": "@tauri-apps/api",
-      "version": "2.12.5",
-      "purl": "pkg:npm/%40tauri-apps/api@2.12.5",
+      "version": "2.13.0",
+      "purl": "pkg:npm/%40tauri-apps/api@2.13.0",
       "licenses": [
         {
           "expression": "Apache-2.0 OR MIT"
@@ -1921,7 +1921,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "1bd40832de5fcc40fe692e108552b7c351d62caa4b2301ff327a42afdcf5ba01841e74b63919aaacb91cd2e00b3a344ae2a5c9cbee188b0f0b0e5fca89c0b51e"
+          "content": "3b4b8ba4e65c1716c732d912bfcb04e96353ba852ee29387b4a427d11e863c014d25a3a06856be2eb4777a6c358d1580f5e6d50bc3d9512dd0da9f3cd7214dac"
         }
       ]
     },
@@ -5413,7 +5413,7 @@
         "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.68.8",
         "pkg:npm/%40rollup/rollup-win32-x64-gnu@4.68.8",
         "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.68.8",
-        "pkg:npm/%40tauri-apps/api@2.12.5",
+        "pkg:npm/%40tauri-apps/api@2.13.0",
         "pkg:npm/%40tauri-apps/cli-darwin-arm64@2.12.6",
         "pkg:npm/%40tauri-apps/cli-darwin-x64@2.12.6",
         "pkg:npm/%40tauri-apps/cli-linux-arm-gnueabihf@2.12.6",
