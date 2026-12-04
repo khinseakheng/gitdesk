@@ -1,0 +1,19 @@
+[package]
+name = "gitdesk"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "=2.9.0"
+serde_json = "1"
+serde = { version = "1", features = ["derive"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+gitdesk-core = { path = "core" }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+gtk = "=0.19.0"

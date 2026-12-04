@@ -1,0 +1,19 @@
+# Reviewed local commits
+
+Status: implemented increment; native UI and cross-platform acceptance pending.
+
+A commit review must identify the exact staged tree, target branch, parent, message and author identities. Status codes alone cannot detect an index edit that remains staged. The native process therefore stores a bounded, expiring, single-use plan and returns an opaque review ID. The frontend cannot supply replacement tree IDs, refs or identities at creation time.
+
+Git `write-tree` captures the index for review. Creation recalculates and compares the plan, then Git `commit-tree` creates that exact tree with the reviewed message and pinned identity configuration. Git `update-ref` updates the explicit reviewed branch only if its old value still matches. No checkout or index reset occurs. External index edits after validation cannot enter the reviewed commit; concurrent ref movement refuses the update. Failed ref updates may leave an unreachable commit object, without moving a branch. Preparation can create tree objects without creating commits or moving refs.
+
+This initial workflow supports normal local branches and unborn HEAD. It does not run hooks or perform signing, merge/sequencer continuation, detached commits, push or automatic staging. Amend uses a distinct explicitly confirmed review. The review discloses unsigned commits and disabled hooks. Signing-enabled configuration is refused rather than silently overridden. Message input is bounded and validated; missing identity is actionable. More complete hook, template-editing and signing workflows remain C05 work.
+
+The shared repository queue serializes GitDesk operations. Git ref compare-and-swap protects against concurrent external ref changes. The activity journal records intent before creation and reconciles after completion; unexpected or unreadable post-operation state requires review. Review IDs expire after fifteen minutes, are consumed before creation, and cannot be reused after a failed attempt. Cancellation removes the pending plan and preserves the message draft in the mounted composer.
+
+Validation uses temporary real Git repositories for initial/ordinary commits, exact tree/message/identity, preserved working files and index, replay/stale-review refusal, changed HEAD/identity/index, validation, signing refusal and hook suppression. UI interaction evidence is still required before marking C05 verified.
+
+References: [Git commit-tree](https://git-scm.com/docs/git-commit-tree), [Git update-ref](https://git-scm.com/docs/git-update-ref), [GitKraken commit workflow](https://help.gitkraken.com/gitkraken-desktop/commits/).
+
+C05 extension: templates are read only on request, with regular-file/UTF-8/size/path checks and explicit draft replacement. Structured co-author fields are validated and composed natively as message trailers; no Git trailer commands execute. The stored review includes the complete resulting message, so creation still checks that exact message. Template configuration and files remain unchanged.
+
+Amend extension: the plan stores both the old branch head (for ref compare-and-swap) and the original ordered parent list (for the replacement commit). Original author identity and ISO author date are pinned during commit-tree creation, while the committer reflects the new operation. The runner accepts only this private date override after stripping inherited Git environment; no generic environment override is exposed over IPC. The original commit is retained in the application-owned refs/gitdesk/recovery/amend namespace before the branch update; existing mismatched refs are not overwritten. History excludes that owned recovery namespace. Native creation requires an explicit amend-confirmed flag in addition to the single-use plan. Activity v7 distinguishes replacements, but automatic undo and determination of whether a commit was shared remain separate work.

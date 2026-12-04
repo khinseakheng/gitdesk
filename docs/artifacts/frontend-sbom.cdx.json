@@ -1,0 +1,5542 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:npm/gitdesk@0.1.0",
+      "name": "GitDesk",
+      "version": "0.1.0"
+    },
+    "properties": [
+      {
+        "name": "gitdesk:coverage",
+        "value": "npm lockfile only; see native-sbom.cdx.json for Cargo.lock coverage"
+      },
+      {
+        "name": "gitdesk:release-ready",
+        "value": "false"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/aix-ppc64@0.25.12",
+      "name": "@esbuild/aix-ppc64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/aix-ppc64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1e19b077a0889d9dddc29b864c5f1f246eb2a169ac4e813ebd8803e27cad655c5cbb5ba51e9510440075509f3e375026dcccf8fb1381ca84284997f80fe0a990"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/android-arm@0.25.12",
+      "name": "@esbuild/android-arm",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/android-arm@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "549fac2af340fc613b09c69c73d0a16bb6e94bc9f2cd5bf48dd560c0d0da478803302ff64d345cdf7229f2aacd61472990e1d44f9399d1b51c34d55943d44b96"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/android-arm64@0.25.12",
+      "name": "@esbuild/android-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/android-arm64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e800262c6ef3c03d59d79f6308a3ef03165de32fd54ced15929ad8cbedcdd85b49f3e0505855d4f8ec40448c00e3a739b5d0fd4ac28667fd6872a052fe000a1e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/android-x64@0.25.12",
+      "name": "@esbuild/android-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/android-x64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e636dbfb68610c7c79a61611d81cbc193584ce7e88f54a91d752b07f6da229b36962bb26441d7c697ffd8af73971a6dc522013ff033e60867a486f503ba6bc92"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/darwin-arm64@0.25.12",
+      "name": "@esbuild/darwin-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/darwin-arm64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "377ce5fa5c470a27e022570c50fe74d7a11291e4232e3ffde7d471c4d608b61220f82407227ba316e5de59b58c8274e8e1ca795d51ea14f9a9caef49eb90b562"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/darwin-x64@0.25.12",
+      "name": "@esbuild/darwin-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/darwin-x64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1d0f646b82b1db5a875f0b654d455b2893809e61b58a95e17564e635788fccf7d62a95ea01255c59d9dfd9b9cbef7c208cdac55c06b7c98bc149df69cdf108a4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/freebsd-arm64@0.25.12",
+      "name": "@esbuild/freebsd-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/freebsd-arm64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "800d01c7be7dfbb26f7b4dcad52d2f90ebb92e0ffce5da2edc4b1e38651eb3c7e554e1b16e10c387f8996a87a4d7563c9adc8a3c6177bcff178679031009b37a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/freebsd-x64@0.25.12",
+      "name": "@esbuild/freebsd-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/freebsd-x64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4c66cedba630db1b07cf1b5b5451845c1147d054403fb82d70f13b3f9c8fef01b2edc5cada83bb4723a12f934b8aa4e5061e3b5e1988517b867225c4a9815f05"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-arm@0.25.12",
+      "name": "@esbuild/linux-arm",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-arm@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "94f0c6c82d493c3a2ef2419ccb06346082f35a58619d18dda1fdd495ca2a6264bd125f35f0b2df2497373d75e0647ac70802acfd9d92799b4326be4cae4c6d3b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-arm64@0.25.12",
+      "name": "@esbuild/linux-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-arm64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f1bc17edaf05821220aeea5cc5be1a5266032e9f295f4eab1a1e47a834fb6c1fbc45d7a596cea61efac51c75b624038f6546e78d4a4a4cb83a102cb3bdab3601"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-ia32@0.25.12",
+      "name": "@esbuild/linux-ia32",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-ia32@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d32f4aadd5676cc336fef1bc29f5346f285437e1050a7cbdfbc836d36818a924953289dbb027cb8d43beac2722ee933458112dcfea0afcf2301e4cf193285aac"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-loong64@0.25.12",
+      "name": "@esbuild/linux-loong64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-loong64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "87ffff2ebe5af6b89bfefd461aa5d51b38cbe1332f553bfeb350cfa3141dcfb97f018bfa2c34b1748c33c64acf5b8dfca145e20edc0cd74a3d3e6c12ffa67436"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-mips64el@0.25.12",
+      "name": "@esbuild/linux-mips64el",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-mips64el@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8b246b3353f3cbd1853032ec5e7d621d49b5f2784a9cd316b1c8e6a78fa1a5a7dc663aebd966d3fff776d316869635c30581ea45c97c1e7c5b5fab9a03f78657"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-ppc64@0.25.12",
+      "name": "@esbuild/linux-ppc64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-ppc64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f6678cfe5457c4c8b93d252a117442b558c46411b007b3ff0f8c93f141bf9b021dcded9a578568e94e600f7f91b281d72a41c27d2c592b3983b2c565463d5040"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-riscv64@0.25.12",
+      "name": "@esbuild/linux-riscv64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-riscv64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "66beca478860294a560306f57f7a39ca04f4e0ccea56b18419718b9e3d796100c912b62efc11a0fb09859480ce749a743e607494bbf1148397660151add8d1d3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-s390x@0.25.12",
+      "name": "@esbuild/linux-s390x",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-s390x@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "32c2a770e7204cdbddb6221273f8d9b3f65ff1dd1c97fb77818597f09f6e6c19d53b0964eb9508104be004e4538a58e5a085a70732ece2a8733e425c8ad23322"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-x64@0.25.12",
+      "name": "@esbuild/linux-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/linux-x64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "baa64c4cbaffcd1fde7788c81a7c122e468798f8ce8c9be79ba4d5562b406b4f122d2f59d1533cc08471ee059b241e7f279e18b883089c3aae5b262f40b66483"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/netbsd-arm64@0.25.12",
+      "name": "@esbuild/netbsd-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/netbsd-arm64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c57c1c4eae0685133b27d03c1afe5ba1a9c78516bf43d28b5667325c709368ce3029f2295a475788ca20fcab27c73274035fa70fece879cbb3a8f9824720468e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/netbsd-x64@0.25.12",
+      "name": "@esbuild/netbsd-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/netbsd-x64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2dde694e5ccfcb763019e7383ae1e1d5a095091bce5dd1fc0e04637c3cbfa2e995a2f9ae4b359f9d2260f95b5a901f429b483134ef41cd6923ea6b4ed4531791"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/openbsd-arm64@0.25.12",
+      "name": "@esbuild/openbsd-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/openbsd-arm64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7c5f7a4fa2ac068fe991023de74140454f5aa463534a5646b2fd6364102570b2f530b8cb34858f0648f93654b3f1a03360a83e78daa49eb509db8401c9b791e4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/openbsd-x64@0.25.12",
+      "name": "@esbuild/openbsd-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/openbsd-x64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "319c975246478d0c54bf32bbacdf032774919ab56b91ef19c91bac1e53fe92ec2a4dc7d62f2a8c384dec49c3cfc9e21737f9832487c65ef70ca8281829e92843"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/openharmony-arm64@0.25.12",
+      "name": "@esbuild/openharmony-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/openharmony-arm64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ae6d185aca94491ae39dc497180ed9bfbf0d6e7c385cbebf773af6d1ccab41fed999172ca2fa5c4417610f8dcdba4df2ed72285b63b1315bf0b91be4f577404a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/sunos-x64@0.25.12",
+      "name": "@esbuild/sunos-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/sunos-x64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "df0192083cae4c7414cedd2757b6e8703cbbdabda5237dd02f78240cd1a4a1ddb612c625d38b0c7f4a8b6fc96e34a4ce9a017f7831033f9045370a01287e38d7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/win32-arm64@0.25.12",
+      "name": "@esbuild/win32-arm64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/win32-arm64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "acc98baeeafae00efe0ca9674aec2a51d44ac9ddd413ba0f2599a7963a84a6d7ac28cf30c7d27c831e6ed3ef4fab47d0416f2fa9e29e6f035775f3b23fef01b2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/win32-ia32@0.25.12",
+      "name": "@esbuild/win32-ia32",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/win32-ia32@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1e4aa79a606809b0b0c5428a34f062c62583182a50195b2b41f26854660b3d3e355d617c947b84e4de9685589ada7e28e502b9338b58af6d7cdbb7cd862e1bc9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/win32-x64@0.25.12",
+      "name": "@esbuild/win32-x64",
+      "version": "0.25.12",
+      "purl": "pkg:npm/%40esbuild/win32-x64@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6a5242d2e099a5316b48bd020838dc8257815cf9c2ac40214c120ba5e029eccfce160a2ab407ad7c1cd7d31334d0c52c5553e956394fb8c6d112a9d90976939c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint-community/eslint-utils@4.10.1",
+      "name": "@eslint-community/eslint-utils",
+      "version": "4.10.1",
+      "purl": "pkg:npm/%40eslint-community/eslint-utils@4.10.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "72e69d73154513cb032ba89625bb3c4a7d1abf636b8764121908559415bd01a007a87c235ac6474fc2c9e211463e1ec048157675e15d33b1ff0cf8ee96687cae"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint-community/regexpp@4.12.3",
+      "name": "@eslint-community/regexpp",
+      "version": "4.12.3",
+      "purl": "pkg:npm/%40eslint-community/regexpp@4.12.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "47be9429bbeca88ebc0c92554d5caa14aa94f7c08de3e07e69cc4d7c40362056ab4b33f44a3b4a7ffdfe7c5897cd3cafe458f73f12e41877b6c2755658cc686d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint/config-array@0.21.2",
+      "name": "@eslint/config-array",
+      "version": "0.21.2",
+      "purl": "pkg:npm/%40eslint/config-array@0.21.2",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9c99762864e5adff468cb8a6808aeef95fe6ce048ad000420d046fc70e418d444bed67c7e6ea169a2cdb1fb401e8c9a730177c7080bdb9c7969deccbd556565b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint/config-helpers@0.4.2",
+      "name": "@eslint/config-helpers",
+      "version": "0.4.2",
+      "purl": "pkg:npm/%40eslint/config-helpers@0.4.2",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "801af137cf203887f747b8dae4af6c97035ac9571980ae923943919b6b81cd378811f79568884ea42b53a31dcfe91ee8da32c5c0b1532e70bb914fd119c60483"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint/core@0.17.0",
+      "name": "@eslint/core",
+      "version": "0.17.0",
+      "purl": "pkg:npm/%40eslint/core@0.17.0",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c8bfec2eba66b43685122523d68b113f84c8d8c0f3d4075d24bfa367b292aaf06e962378c6a618e7821f74df2a0fc4e86ba8358a5a298757f140d9233b1aeba5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint/eslintrc@3.3.7",
+      "name": "@eslint/eslintrc",
+      "version": "3.3.7",
+      "purl": "pkg:npm/%40eslint/eslintrc@3.3.7",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "178da0f3d41de68016b69d24d279d2ae3ce200acdaef0f12553e264ad735f0b64c6916f82751d00072c26a512d0c2c6b4ee92cc7b354f6ab2678bc2939f3ea5b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint/js@9.39.5",
+      "name": "@eslint/js",
+      "version": "9.39.5",
+      "purl": "pkg:npm/%40eslint/js@9.39.5",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "432c10baccd087bee92170acabdf7c73c85b8524c8fdacd3b72d59e8de7776602e74a1e1cb9ef78f7caf44bb17d814a9f18a4bb680841bc13d0c97bef33521e0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint/object-schema@2.1.7",
+      "name": "@eslint/object-schema",
+      "version": "2.1.7",
+      "purl": "pkg:npm/%40eslint/object-schema@2.1.7",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "56d00e6b299655f65c9996e9e84da6ca6a43207bf28d7b3fd762ea5988d5c3aaa3adf17e54af9fc86df7902873de79caf92539fcd7873aaad31074bcb173b738"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40eslint/plugin-kit@0.4.1",
+      "name": "@eslint/plugin-kit",
+      "version": "0.4.1",
+      "purl": "pkg:npm/%40eslint/plugin-kit@0.4.1",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e37feab6b0d4a24afb2c9aa8176737f91227bbfb78cdfae961da120df632860e76af02d5e939cebdd1b87d79bb224481df012b91c9894bd88486356d3921238c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40humanfs/core@0.19.2",
+      "name": "@humanfs/core",
+      "version": "0.19.2",
+      "purl": "pkg:npm/%40humanfs/core@0.19.2",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5215cd9be08531671b0a15f2c05c249a1aa3b373d10a67126bf85f0602c86fba10e4735bd704b489c5ac1ad48050d81e7c7788f9e06b03c2357f199b1ec19dbc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40humanfs/node@0.16.8",
+      "name": "@humanfs/node",
+      "version": "0.16.8",
+      "purl": "pkg:npm/%40humanfs/node@0.16.8",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "804d5e40d67747efa44f3154a5d1a5a66cbc903643fcc2f21ea0f0aa3915408d0931d2350f9d6ccb51fde7c3cd5d890cdab01a73b7b9fc29c8299ac7b4f87705"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40humanfs/types@0.15.0",
+      "name": "@humanfs/types",
+      "version": "0.15.0",
+      "purl": "pkg:npm/%40humanfs/types@0.15.0",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "659d70d1aa10930b94b82ed87feeec75e68d7ea42288b71245b7c8d3ca00c6a2eda5742bf402155fb032ec72c3ba22d801a14fbbca0160dabf4088bd5111c9dd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40humanwhocodes/module-importer@1.0.1",
+      "name": "@humanwhocodes/module-importer",
+      "version": "1.0.1",
+      "purl": "pkg:npm/%40humanwhocodes/module-importer@1.0.1",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6f1bde57857cbf961be277054d3deb3d281904ea429237cad32e28555549c08b8354144c0d7acfc9744bf7cf22e5aa7d9bd6e7c8412359f9b95a4066b5f7cb7c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40humanwhocodes/retry@0.4.3",
+      "name": "@humanwhocodes/retry",
+      "version": "0.4.3",
+      "purl": "pkg:npm/%40humanwhocodes/retry@0.4.3",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6d5d13828f4ae217cf09e93e68c027f35469a452afdb248341e328499baf4c04b2c0d4e7549080ac2644d855aaa6f21ab4abbb54c44b5a547511acef5610f285"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "version": "1.1.0",
+      "purl": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0",
+      "licenses": [
+        {
+          "expression": "BlueOak-1.0.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "18f9bf0dbbe4e512e68519f15c86bb9d3a4ad31b65e04d308f432c96cb8d889d45211394fb6fbd960502fdd805ec4cb84025a17c4b20c6294c44c09d1cf7c37f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-android-arm-eabi@4.68.8",
+      "name": "@rollup/rollup-android-arm-eabi",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-android-arm-eabi@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ee5f4575e0868e198c4d578f82774ae2df6ee6d2d1f95b934cca327343ec72a6437588d2d3b66c434bd062c5ac383bbf65960f1bb5952706d467bee7d61553fb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-android-arm64@4.68.8",
+      "name": "@rollup/rollup-android-arm64",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-android-arm64@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "91792422226e8c18c0ac7c044e8cfdf4142a22a89b9f8c5d57a4a3b286b1b99cef2d4095133a074352e9eb69bbc4e8692d1a56a42b712f6654cbf0032aecfdfe"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-android-x64@4.68.8",
+      "name": "@rollup/rollup-android-x64",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-android-x64@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "298a01ca09c7b37cd438b474cfb49aaa132752b485f696ee4ce253fee1cadcfae009776fff168cb9b643f230a983a353a38e9d79ab0b81946adfcc454f2bbcbb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-darwin-arm64@4.68.8",
+      "name": "@rollup/rollup-darwin-arm64",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-darwin-arm64@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "626054363826e5bb23381c8ef87d5315bb8665ef999c7718b4f5d88fdf8bd5cc13bbf046f338ee5333b63c7f4ac12f393f4507f9624349bfa643686a8e9e6e05"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-darwin-x64@4.68.8",
+      "name": "@rollup/rollup-darwin-x64",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-darwin-x64@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5cc5f9c9bb8e9a4c22335dca26db01c5a919ebda72691f6d851614d9f31e8e1681d15bb32cc22421cfbd4c1b2edabbf7e1e11fe9769230e68b3b21201c65874d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-freebsd-arm64@4.68.8",
+      "name": "@rollup/rollup-freebsd-arm64",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-freebsd-arm64@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5ae05749c5890daa8f24ac15ae8b547b5b0cf431d630df77ec2db744296dd0c54756dec0d6b072dbce597d94cb71c3c454cc6618932dda3bdd1cc388df796b28"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-freebsd-x64@4.68.8",
+      "name": "@rollup/rollup-freebsd-x64",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-freebsd-x64@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "91e8301aa3f7acc7a710c68aa3c3b33016f95af2d6da1da3ad0de22ae629b534c5f02ff2bb1cfe8629e304faed62e20f2c90f0c4773f86fd9ee2ee699abaa8f4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.68.8",
+      "name": "@rollup/rollup-linux-arm-gnueabihf",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "41cb74a0b335cc635bbeab35b9d427b9c860f90f6e1db90c710a827ecdccedfa0d9fb1ef124532a5f167f68e5f9258a6508e4e1770369cc927778fefac4c9e56"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.68.8",
+      "name": "@rollup/rollup-linux-arm-musleabihf",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c531f9bc3fa55bfe4c53790bfcea7c452486fcef5fc54419b897120669817987a6f6e5d8bc2aba3c31f1fe80d235ec8b0ffa78a46ba31b63d523447c3230214b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.68.8",
+      "name": "@rollup/rollup-linux-arm64-gnu",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "94f3d2b66ca7487bf05a94ab02cb9e98f141f8458539b5e3c33e3810ae07a61e3b53a481024d4a7a1ab932423b8bc118563ad775d68057b624247f265fc41265"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.68.8",
+      "name": "@rollup/rollup-linux-arm64-musl",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "91992f21802284cea5e8cfa08925076b20c37ff24bf93611e5b6168805fbfe35055af324326cac038195d85d073ac5d0344c9cb56df1d712e3c30d46a96ed0d7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-loong64-gnu@4.68.8",
+      "name": "@rollup/rollup-linux-loong64-gnu",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-linux-loong64-gnu@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5d928b10863defb389afacd4b4aea795070b5e67b7e1cf07a95a77f9698a43129537a363f9bf6a1376475880c75f39c726c1a5d80b1a30e801d062f47e464652"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-loong64-musl@4.68.8",
+      "name": "@rollup/rollup-linux-loong64-musl",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-linux-loong64-musl@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fac37e163e85f6cba4f1290be9ba087d70e68fd889c1228f093782cbcfe97d3387bb3357f9dba14dbf6eca3eb5e78a152bc39d979ce02f80d7459cd78ec44a73"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.68.8",
+      "name": "@rollup/rollup-linux-ppc64-gnu",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1010aedee0c5686c12a1d525f9747ccae6ef5455244a8e902bd60020e575be58ea9edcd3176fe65cb33abad80b69219fffca0cfaa11ef008b425de3eb7232821"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-ppc64-musl@4.68.8",
+      "name": "@rollup/rollup-linux-ppc64-musl",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-linux-ppc64-musl@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8510b48d676c2c17240a28f1db08947e4ef35b54aa116e3bc8cb023680c69907e8aaad008d6fbd51866ac60dcb4e61bbe8fc8735d346052baca41dc2aab84620"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.68.8",
+      "name": "@rollup/rollup-linux-riscv64-gnu",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3992ab4d15b21a72c84d44e2a5b7970ddb5bd9dc503f2164fc56f0f6a111f2922f77625af611c42e463416fe69f726189229aab7356102928a5c6bf47161901b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.68.8",
+      "name": "@rollup/rollup-linux-riscv64-musl",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1e685245243e74e78e9ed3df998bb1e2b0a93902edb066dc18b42ee279bc8a0dedb95a9efdb29f0c7a2b837e8b280a98ab85ff9f016befd226b5a1471ec9f8ba"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.68.8",
+      "name": "@rollup/rollup-linux-s390x-gnu",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c24d428b586c31111a0442e828f4a7cd1021d685142c8fbc91f6f6179bd59930f621c7d1f4028cb240aeb22cd984802fa233ad3d98a13e3e0e74acba89f67085"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.68.8",
+      "name": "@rollup/rollup-linux-x64-gnu",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "983b9fa1427a7e72999c2ca3577b06103bd741090cea3d5498834785e197e0499abb74d9589cd7dec09599bce4341f96d86f3806215074309c174f65bf48b454"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-x64-musl@4.68.8",
+      "name": "@rollup/rollup-linux-x64-musl",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-linux-x64-musl@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ec41952fdad84584197b7502f094337c137daf1938f3845fb38bbfc865ae99360a51d26dead99d3fed18dea1ef02fcc9090f8940ce6b4aa65b572ac9011946a4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-openbsd-x64@4.68.8",
+      "name": "@rollup/rollup-openbsd-x64",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-openbsd-x64@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "526925cfe4121b0296415955aec309af0171d6835160782bc521a264cf29242329cd69cc0cc8a70e13c82dfd01bd15df03540e02bb0372cf8013b25de9d431bc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-openharmony-arm64@4.68.8",
+      "name": "@rollup/rollup-openharmony-arm64",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-openharmony-arm64@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "065469eaecd00cae6b73301d69743c765488445465903441aa96fc186b6ff22c19c5074e8e88a0745539b7975cc699e953471a3284fd987dbb332025e1d5b02b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.68.8",
+      "name": "@rollup/rollup-win32-arm64-msvc",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "49cf0c91ffdf55f715d2104934344833cd818d2e24267d8e7f48cff1d810f93a1daaec6d099ff90fa1604ac637b8de48066362f19adbfce1ddeb420460a6b0f9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.68.8",
+      "name": "@rollup/rollup-win32-ia32-msvc",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5cf4c55dc94df88f827eedce3560ecc3ebaf8126634c96b5076bb612fb5d2a549d80d53a9ab39976079a324bcdfb64f628f4c45e7e9f9d163c20e0e5460dff4e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-x64-gnu@4.68.8",
+      "name": "@rollup/rollup-win32-x64-gnu",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-win32-x64-gnu@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "eb775688782fa567227a77ddaf8eb9953dd2227e2edf9df9bdb0df68b2a14a7d05d8a274e9b6dc52c7b00c625950f6426c9ebba844ab3c385bf3952759d6f97b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.68.8",
+      "name": "@rollup/rollup-win32-x64-msvc",
+      "version": "4.68.8",
+      "purl": "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fd6d4b06c31e4007620ae1f767682446ca65de69712fe6eeb649e1ab8bd78e6c4ee39bee4f4f01aa17a1c43a04e184be9bab3d961a6ae8cf7f3e34c4020f0f63"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40tauri-apps/api@2.12.5",
+      "name": "@tauri-apps/api",
+      "version": "2.12.5",
+      "purl": "pkg:npm/%40tauri-apps/api@2.12.5",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "false"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1bd40832de5fcc40fe692e108552b7c351d62caa4b2301ff327a42afdcf5ba01841e74b63919aaacb91cd2e00b3a344ae2a5c9cbee188b0f0b0e5fca89c0b51e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40tauri-apps/cli@2.12.6",
+      "name": "@tauri-apps/cli",
+      "version": "2.12.6",
+      "purl": "pkg:npm/%40tauri-apps/cli@2.12.6",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fdc39e420aaaf0f0433ce0ce8e34f4607b38ab12821dc40c58c8819b8acb33724dafd99913e3c734a38ae3302484852d60c34bff47f0796e3c54dbf30f501ba8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40tauri-apps/cli-darwin-arm64@2.12.6",
+      "name": "@tauri-apps/cli-darwin-arm64",
+      "version": "2.12.6",
+      "purl": "pkg:npm/%40tauri-apps/cli-darwin-arm64@2.12.6",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5289309358457c9a06e78fa40fc894d12b77de300890dbe88e78c47c167a51b2f9ae7335d00885c144bfd831d327d478fca6dae14e38bfb7637ccb961534207a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40tauri-apps/cli-darwin-x64@2.12.6",
+      "name": "@tauri-apps/cli-darwin-x64",
+      "version": "2.12.6",
+      "purl": "pkg:npm/%40tauri-apps/cli-darwin-x64@2.12.6",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5a16a1ab37321c2a42ce1e1369fd196c19ba9c692fb8e4a1e5f7eb80e3bb11d61a61ef910502bc2ce945bbe6db8ee979bfd71d2c38b791ca3ed3eec8959b5354"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40tauri-apps/cli-linux-arm-gnueabihf@2.12.6",
+      "name": "@tauri-apps/cli-linux-arm-gnueabihf",
+      "version": "2.12.6",
+      "purl": "pkg:npm/%40tauri-apps/cli-linux-arm-gnueabihf@2.12.6",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "181eb078dfa2147c62159f5238a5ba7c8362b3b827c688683a5751eecaf205eeee69abe414668c09ad3242ce678de5cf5afce513d593435df3f280e39aa2be5b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40tauri-apps/cli-linux-arm64-gnu@2.12.6",
+      "name": "@tauri-apps/cli-linux-arm64-gnu",
+      "version": "2.12.6",
+      "purl": "pkg:npm/%40tauri-apps/cli-linux-arm64-gnu@2.12.6",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "99d1e850560a7f3b54b4f284d02da1846904a3b8fab305e383ee724512920fb03680b9113d01485d60ff0c062188975e024c80f0c08fea7bef2af83fe18af259"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40tauri-apps/cli-linux-arm64-musl@2.12.6",
+      "name": "@tauri-apps/cli-linux-arm64-musl",
+      "version": "2.12.6",
+      "purl": "pkg:npm/%40tauri-apps/cli-linux-arm64-musl@2.12.6",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d81c41fbd6b7251374789d2dd2a19ef082897e004b3990c4f1ae3df4e5c7fb283827d6cca522b5a075c1c671ee48715685bcb842743fb7eb017fbb510b451978"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40tauri-apps/cli-linux-riscv64-gnu@2.12.6",
+      "name": "@tauri-apps/cli-linux-riscv64-gnu",
+      "version": "2.12.6",
+      "purl": "pkg:npm/%40tauri-apps/cli-linux-riscv64-gnu@2.12.6",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b1be7c46c3477b1f5056a1dd37571ff4c3256a651602d935373bb14d96a55270541df6e521b7bbd617e6748eb084367ce0cb9f80e75e83f6f3be1adb652d6bd3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40tauri-apps/cli-linux-x64-gnu@2.12.6",
+      "name": "@tauri-apps/cli-linux-x64-gnu",
+      "version": "2.12.6",
+      "purl": "pkg:npm/%40tauri-apps/cli-linux-x64-gnu@2.12.6",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6406f8fc21d199adc4ae32f64467c78c84d350122ce33c927f4848962f4175d3ad11d4b1d337b484483197e1df0557393845bf4266e2676136f829241dcf0f72"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40tauri-apps/cli-linux-x64-musl@2.12.6",
+      "name": "@tauri-apps/cli-linux-x64-musl",
+      "version": "2.12.6",
+      "purl": "pkg:npm/%40tauri-apps/cli-linux-x64-musl@2.12.6",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b9e4b33360eeeabe22d5dfe56f2f6412fae13e75f0e7333f558bdc5b595d1164a9914c95a21b015e4983f94eef32c9045b9b5778251e9e48bb9d8571c86046a5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40tauri-apps/cli-win32-arm64-msvc@2.12.6",
+      "name": "@tauri-apps/cli-win32-arm64-msvc",
+      "version": "2.12.6",
+      "purl": "pkg:npm/%40tauri-apps/cli-win32-arm64-msvc@2.12.6",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e9b98eb7605049ed016dafb908971329230bed53980f1ca200ac81ae3a3ce95c4c742d6eb08426925bb75dcf37b374282b5ace330c1b00d94f17a8b94769af22"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40tauri-apps/cli-win32-ia32-msvc@2.12.6",
+      "name": "@tauri-apps/cli-win32-ia32-msvc",
+      "version": "2.12.6",
+      "purl": "pkg:npm/%40tauri-apps/cli-win32-ia32-msvc@2.12.6",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f6af5914db85ade05ccf0c89ba1865ac4381cc60a5c165188ab43618197ae98e8468d975ec874b1fc4d1aa863dc180752e772d3418be15afd6306b4503806d15"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40tauri-apps/cli-win32-x64-msvc@2.12.6",
+      "name": "@tauri-apps/cli-win32-x64-msvc",
+      "version": "2.12.6",
+      "purl": "pkg:npm/%40tauri-apps/cli-win32-x64-msvc@2.12.6",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 OR MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8a89fb0a16e3db544ec4c4698d0ec6f2bcf9b0839a23b228050ba6d68ab9b25d55e73196c9cfe86270ab42156a3b64f12bf9410d6c6deb8f01ccb8b4d926375e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/estree@1.0.11",
+      "name": "@types/estree",
+      "version": "1.0.11",
+      "purl": "pkg:npm/%40types/estree@1.0.11",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "60174d7b925c8d8474b0f8495b54087910a6235d58858bda46e182b3df9609e4d36fe6216f6044d9731ee7fc00a85d7414ae60dfeab53c38500017d3eda5f482"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/json-schema@7.0.15",
+      "name": "@types/json-schema",
+      "version": "7.0.15",
+      "purl": "pkg:npm/%40types/json-schema@7.0.15",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e7e7cff0ff0c14d0be0326420f1ac1da991914f1b3a90594ce949ebae54bbe6f1531ca2b3586af06aa057312bc6d0cf842c6e7e2850411e9b8c032df732b061c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/react@19.3.3",
+      "name": "@types/react",
+      "version": "19.3.3",
+      "purl": "pkg:npm/%40types/react@19.3.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2bcb96a49738b5e8ae38f7623f5ba68de03dac632054f897ba82fae9f712d50970053d5632a63c3ce466b9bf4569da2922cf91096eac89812cecba6afaf0e5a2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/react-dom@19.3.0",
+      "name": "@types/react-dom",
+      "version": "19.3.0",
+      "purl": "pkg:npm/%40types/react-dom@19.3.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "648edb538da66575ca1e7fea34b130d88adb888354ed7e7ebdf81d8b10479023696165e32a07d0fcffaec866f90a338b07d51c9d37a0debca542d5768729b8e1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40typescript-eslint/eslint-plugin@8.74.0",
+      "name": "@typescript-eslint/eslint-plugin",
+      "version": "8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/eslint-plugin@8.74.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cf7297935f959be77cd9946994ea02f3d868e117f575ae63bbab31f3fffdd869cde77d94eb60c63e31025e4915aad63322fd33a099693b7f525f667db64e8b57"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40typescript-eslint/parser@8.74.0",
+      "name": "@typescript-eslint/parser",
+      "version": "8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/parser@8.74.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "79cafc01876283b6af564c5a1dd42fc479c827f98eca588ee06bffb9617cabaf6f05ec3fcf7b1ec6a0701d4657e55aa5f8db34c38b07ea004b9080866cebc990"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40typescript-eslint/project-service@8.74.0",
+      "name": "@typescript-eslint/project-service",
+      "version": "8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/project-service@8.74.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cff9b29ae13e26511e48522fdcca3bd04be01b5673ef81e5d080df1317d7bad01100ff37e1bb7e329a530fb9950309993b419dc5d3808b48db4da9bbe3d787ea"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40typescript-eslint/scope-manager@8.74.0",
+      "name": "@typescript-eslint/scope-manager",
+      "version": "8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/scope-manager@8.74.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "92939da6ee02a56379537f28c777fbdbb0f059106d500561c9426da930587b981fdb0628c5a73b3e028fd78b71af137b20256d72394b7738ea7d18294a70cabd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40typescript-eslint/tsconfig-utils@8.74.0",
+      "name": "@typescript-eslint/tsconfig-utils",
+      "version": "8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/tsconfig-utils@8.74.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a74ef002e692e818c26203925ca262e1886f4e701fedf886dfb7bd4c77299d869012dd908934d86562b05053607918b2c2232e75ace1ce075d022ad9d06807b5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40typescript-eslint/type-utils@8.74.0",
+      "name": "@typescript-eslint/type-utils",
+      "version": "8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/type-utils@8.74.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "095dd8de56bc97717d00d7f171fa604928908094dee0878b128655e0efe0716f3a520a7c5fa48a890d2f9be41e81769121b6c33289196521770350a0894fe43f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40typescript-eslint/types@8.74.0",
+      "name": "@typescript-eslint/types",
+      "version": "8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/types@8.74.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3299ccac90953693f58952fc3621e4419810a883011f97b00c650f061d69a905f016d3058ec975334dd07183d79afeacb42284885d0f37b0866d4d596d717310"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40typescript-eslint/typescript-estree@8.74.0",
+      "name": "@typescript-eslint/typescript-estree",
+      "version": "8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/typescript-estree@8.74.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c0bdf8f24ea5f760cd1be90f3f9ad5a4ac0d068cfb6b7c51672dd33ca735bb2990b6d77bbbb81c32fdde10d99cba1e028c2e263b71533340d8b2d1573320cbbb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40typescript-eslint/utils@8.74.0",
+      "name": "@typescript-eslint/utils",
+      "version": "8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/utils@8.74.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2295973f15d7a26cf1c9372f8e16497b181dbed4d1d53a282c03e9bb1cda1aa43c047965d657f862ca7f05313f9745394c9fb1d63ec1e1b10cf292d1aef63e5c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40typescript-eslint/visitor-keys@8.74.0",
+      "name": "@typescript-eslint/visitor-keys",
+      "version": "8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/visitor-keys@8.74.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5d26663ad3146d608120cfb604ad77e05c8c1719a5975996da63cb93f3d2c18418cc620f320240a8bf76f54e2a5d58b32efed7ab96fbaf8d7fa3b3a66eec24d2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/acorn@8.19.0",
+      "name": "acorn",
+      "version": "8.19.0",
+      "purl": "pkg:npm/acorn@8.19.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a09940dd78919bb0b293aa850f6267f1a93d07b8d2cb4ab2d340033b7fbc7694f42d28c58a1418bf80b4d8b142498255dd0dfbc58c30472e66f88a48894cea5b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/acorn-jsx@5.3.2",
+      "name": "acorn-jsx",
+      "version": "5.3.2",
+      "purl": "pkg:npm/acorn-jsx@5.3.2",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "aeaf6cf893617f4202863b435f196527b838d68664e52957b69d0b1f0c80e5c7a3c27eef2a62a9e293eb8ba60478fbf63d4eb9b00b1e81b5ed2229e60c50d781"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ajv@6.15.0",
+      "name": "ajv",
+      "version": "6.15.0",
+      "purl": "pkg:npm/ajv@6.15.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7e0171ec77e8abad32b4ad9cec386717c8c8bf362038cc5fba08cb3923078cb20f81e9ea6bb4bba1a6a001352af7d995e8862f376b51982d309d3617ea23db33"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ansi-styles@4.3.0",
+      "name": "ansi-styles",
+      "version": "4.3.0",
+      "purl": "pkg:npm/ansi-styles@4.3.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cdb07dac22404f5adb8e25436f686a2851cd60bc60b64f0d511c59dc86700f717a36dc5b5d94029e74a2d4b931f880e885d3e5169db6db05402c885e64941212"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/argparse@2.0.1",
+      "name": "argparse",
+      "version": "2.0.1",
+      "purl": "pkg:npm/argparse@2.0.1",
+      "licenses": [
+        {
+          "expression": "Python-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f3ef56a9e6db173a57f4e47e59ae8edbd6ac22881e44ccdc1ad00835da4c1c7c80835d1fd3969215505b704a867ff3d7c35123019faadbf6c4060dc3beeacadd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/balanced-match@4.0.4",
+      "name": "balanced-match",
+      "version": "4.0.4",
+      "purl": "pkg:npm/balanced-match@4.0.4",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "04bae011c453c17da8ea01b118e08dc8cbc64a9df96287ee633c3d87520c4d198aaadb40659554ebb6dd6fd3ebdaf50703cfa3de2dad25f8cee82ebee26c864c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/balanced-match@1.0.2",
+      "name": "balanced-match",
+      "version": "1.0.2",
+      "purl": "pkg:npm/balanced-match@1.0.2",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "de849e50ed13315ebb84dd4099b5ec2b8c9aa94eed8e21e56f144364ea47d0a5bdf82797e1b440697d009f1b74b71d8cae94695b041a3f02252121098585393f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/brace-expansion@5.1.0",
+      "name": "brace-expansion",
+      "version": "5.1.0",
+      "purl": "pkg:npm/brace-expansion@5.1.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "69ad750efe3dd462a762ac5aba5dda449d2ccdec3bc8c24c7d93e7a83e383631ab657a23eb6978d4e1030e97690b8784d8ff3cbc115f2ee4b2461a46f75354be"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/brace-expansion@1.1.22",
+      "name": "brace-expansion",
+      "version": "1.1.22",
+      "purl": "pkg:npm/brace-expansion@1.1.22",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "08a2c34ee4ac374fabd5384cd16933cc123b7673c8eb11067dafc99d56082bd24d040d4dd4dc8fc17547a2bfff34a0ffcb7b03c69efae2c65d2e114aee91fc5d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/callsites@3.1.0",
+      "name": "callsites",
+      "version": "3.1.0",
+      "purl": "pkg:npm/callsites@3.1.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3fc06302c5ef652f95203508d7584709012fef8613ebb6148b924914d588a8bdb7e6c0668d7e3eab1f4cbaf96ce62bf234435cb71e3ac502d0dda4ee13bb2c69"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/chalk@4.1.2",
+      "name": "chalk",
+      "version": "4.1.2",
+      "purl": "pkg:npm/chalk@4.1.2",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a0a9db845c91217a54b9ecfc881326c846b89db8f820e432ba173fc32f6463bfd654f73020ef5503aebc3eef1190eefed06efa48b44e7b2c3d0a9434eb58b898"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/color-convert@2.0.1",
+      "name": "color-convert",
+      "version": "2.0.1",
+      "purl": "pkg:npm/color-convert@2.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4511023ec8fb8aeff16f9a0a61cb051d2a6914d9ec8ffe763954d129be333f9a275f0545df3566993a0d70e7c60be0910e97cafd4e7ce1f320dfc64709a12529"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/color-name@1.1.4",
+      "name": "color-name",
+      "version": "1.1.4",
+      "purl": "pkg:npm/color-name@1.1.4",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "74ecbedc0b96ddadb035b64722e319a537208c6b8b53fb812ffb9b71917d3976c3a3c7dfe0ef32569e417f479f4bcb84a18a39ab8171edd63d3a04065e002c40"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/concat-map@0.0.1",
+      "name": "concat-map",
+      "version": "0.0.1",
+      "purl": "pkg:npm/concat-map@0.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fd2aefe1db30c903417e8846a73f68e986f71b3dd2ad40ea047e6b4ee84647b6a1b656d82a7571c366c214c4658da03b1171da5d9f30b07768745bdb9212a6aa"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/cross-spawn@7.0.6",
+      "name": "cross-spawn",
+      "version": "7.0.6",
+      "purl": "pkg:npm/cross-spawn@7.0.6",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b95d903963f69d6ceccb668ca7c69189b862f5d9731791e0879487681f4e893184c834e2249cb1d2ecb9d505ddc966ed00736e6b85c9cd429c6b73b3294777bc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/csstype@3.2.4",
+      "name": "csstype",
+      "version": "3.2.4",
+      "purl": "pkg:npm/csstype@3.2.4",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3e829aa0fcd06a99c4a2a5129c7c75bba5ba92ef0254480ab27a669b35379b59f09227693c143c57f66adbe6d636bb0e2a828bc1319d6f1eb117b0573f5ccb55"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/debug@4.4.3",
+      "name": "debug",
+      "version": "4.4.3",
+      "purl": "pkg:npm/debug@4.4.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "446c305a7c10be455f6af295b76d8518bc3ec5849dcc04709b4aeee83853540dee994e6165cdbc57790ee2cb6062bcab4e52e9baf808f468a28e5b408cd6dca8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/deep-is@0.1.4",
+      "name": "deep-is",
+      "version": "0.1.4",
+      "purl": "pkg:npm/deep-is@0.1.4",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a083f392c993838fccae289a6063bea245c34fbced9ffc37129b6fffe81221d31d2ac268d2ee027d834524fcbee1228cb82a86c36c319c0f9444c837b7c6bf6d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/esbuild@0.25.12",
+      "name": "esbuild",
+      "version": "0.25.12",
+      "purl": "pkg:npm/esbuild@0.25.12",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6db3c1618aed65b92de8eb3a1624cb093171beae2db7724a6a5975bd1c2c840ddf755cedb0b01ab45699a1b864042f3f06b3deb686b4a24b18a0a5e81b8af226"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/escape-string-regexp@4.0.0",
+      "name": "escape-string-regexp",
+      "version": "4.0.0",
+      "purl": "pkg:npm/escape-string-regexp@4.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4eda5c349dd7033c771aaf2c591cc96956a346cd2e57103660091d6f58e6d9890fcf81ba7a05050320379f9bed10865e7cf93959ae145db2ae4b97ca90959d80"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/eslint@9.39.5",
+      "name": "eslint",
+      "version": "9.39.5",
+      "purl": "pkg:npm/eslint@9.39.5",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0e0652eb668f2d72a59f120b4bf0180a846f1da65e5dc788ce55cf924186cc9592a30d5a124d256d39715129728c2f2371a2b101d3a74c3cfea35245481b328f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/eslint-scope@8.4.0",
+      "name": "eslint-scope",
+      "version": "8.4.0",
+      "purl": "pkg:npm/eslint-scope@8.4.0",
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b0d5ce7ca0a7ef8aedf1120228cbc94bb5ca57f5e4f6403b0f226bf262629374bb0b0832dea964926c92dae401de388983a54d75977fa43049bb49ef1b63654e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/eslint-visitor-keys@3.4.3",
+      "name": "eslint-visitor-keys",
+      "version": "3.4.3",
+      "purl": "pkg:npm/eslint-visitor-keys@3.4.3",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c2973e2d77a2ca28acc4f944914cd4eacbf24b57eb20edcc8318f57ddcbb3e6f1883382e6b1d8ddc56bf0ff6a0d56a9b3a9add23eb98eb031497cfdad86fa26a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/eslint-visitor-keys@5.0.1",
+      "name": "eslint-visitor-keys",
+      "version": "5.0.1",
+      "purl": "pkg:npm/eslint-visitor-keys@5.0.1",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b43e34787c40df98743c421935e223907a034786238c9a77e1b88cd260efa6505efff981f881c2a870c657ba7117eecc9254ef8a085c08f3d90bbca75b28dd4c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/eslint-visitor-keys@4.2.1",
+      "name": "eslint-visitor-keys",
+      "version": "4.2.1",
+      "purl": "pkg:npm/eslint-visitor-keys@4.2.1",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "521764e6c7ea71e7bff47feb08e262918cfaee8d1ad93c3684644f386d98d51d9d83b6eb45ed6e1b4c9a3500c7bbe4cefee40f17fe5e09aa6f612987523b7b25"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/espree@10.4.0",
+      "name": "espree",
+      "version": "10.4.0",
+      "purl": "pkg:npm/espree@10.4.0",
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8fa3c0436b94afbf4f6610633f90b97e197c7b7f459919ce8ec0f99469d6ac553c8b61bbefab412bbfa73fc2ae4144d3c80654c1f42a5c082b547e4c6c7f4261"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/esquery@1.7.0",
+      "name": "esquery",
+      "version": "1.7.0",
+      "purl": "pkg:npm/esquery@1.7.0",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "029e86d16430714fcb1ecbcbc0e3757c0417f59a7403663a63f709065f6bfc96d6f74672838ff36c6eb3cca6b639300b10b6ab60798abb41a1a4ce443beed3d2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/esrecurse@4.3.0",
+      "name": "esrecurse",
+      "version": "4.3.0",
+      "purl": "pkg:npm/esrecurse@4.3.0",
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2a67ca2f76fa1be457bcff0dd6faf74ead642ffa021609f63585c4b6a3fcfcbde929aa540381bc70555aa05dd2537db7083e17ca947f7df8a81e692d8bafd36a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/estraverse@5.3.0",
+      "name": "estraverse",
+      "version": "5.3.0",
+      "purl": "pkg:npm/estraverse@5.3.0",
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "30c74046e54443388d4de243f0380caa6870475d41450fdc04ffa92ed61d4939dfdcc20ef1f15e8883446d7dfa65d3657d4ffb03d7f7814c38f41de842cbf004"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/esutils@2.0.3",
+      "name": "esutils",
+      "version": "2.0.3",
+      "purl": "pkg:npm/esutils@2.0.3",
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "915b1ca97938382a7af126747648042958baffc8a3df4d0a0564c9ab7d8ffdd61e5934b02b8d56c93c5a94dd5e46603967d514fcb5fd0fb1564a657d480631ea"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-deep-equal@3.1.3",
+      "name": "fast-deep-equal",
+      "version": "3.1.3",
+      "purl": "pkg:npm/fast-deep-equal@3.1.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7f7a90f68432f63d808417bf1fd542f75c0b98a042094fe00ce9ca340606e61b303bb04b2a3d3d1dce4760dcfd70623efb19690c22200da8ad56cd3701347ce1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-json-stable-stringify@2.1.0",
+      "name": "fast-json-stable-stringify",
+      "version": "2.1.0",
+      "purl": "pkg:npm/fast-json-stable-stringify@2.1.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "96177fc05f8b93df076684c2b6556b687b5f8795d88a32236a55dc93bb1a52db9a9d20f22ccc671e149710326a1f10fb9ac47c0f4b829aa964c23095f31bf01f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fast-levenshtein@2.0.6",
+      "name": "fast-levenshtein",
+      "version": "2.0.6",
+      "purl": "pkg:npm/fast-levenshtein@2.0.6",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0c25eee887e1a9c92ced364a6371f1a77cbaaa9858e522599ab58c0eb29c11148e5d641d32153d220fcf62bcf2c3fba5f63388ca1d0de0cd2d6c2e61a1d83c77"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fdir@6.5.0",
+      "name": "fdir",
+      "version": "6.5.0",
+      "purl": "pkg:npm/fdir@6.5.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b486d8b596ee70eb340511aa3c992c84951874bf920c7edd54cf208f2f84469dd60148cb105244fb4da46a7c87b708d63a7c2b298062c0098cd29e242c90275e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/file-entry-cache@8.0.0",
+      "name": "file-entry-cache",
+      "version": "8.0.0",
+      "purl": "pkg:npm/file-entry-cache@8.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5d74d4c02be2b1ae6869c34644ff527cdb5804d00c8be44fc011666e564417b37bb301d8412ebf65f93b491c31e03e63dc21f6d7560d45ca350c430d55f6429d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/find-up@5.0.0",
+      "name": "find-up",
+      "version": "5.0.0",
+      "purl": "pkg:npm/find-up@5.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "efcfcf5d3d7094b2c3813cc3b3bb23abd873cf4bd70fece7fbbc32a447b87d74310a6766a9f1ac10f4319a2092408dda8c557dd5b552b2f36dac94625ba9c69e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/flat-cache@4.0.1",
+      "name": "flat-cache",
+      "version": "4.0.1",
+      "purl": "pkg:npm/flat-cache@4.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7fb71c14f2b7497147a71d795081b2449fc525072db8a674cd5b8dddfac1a381e72b771acbd5445b447ac8f6051c2d0082a86e90fcca8eadb6b790e6032a86cb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/flatted@3.4.4",
+      "name": "flatted",
+      "version": "3.4.4",
+      "purl": "pkg:npm/flatted@3.4.4",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e7ec9b841640344271687dd7e5ebc015ab54c4b7c41d2afb9fa91827ed50774994aabe1ebbd8087fa1836d61dff112628c7ae38cef06fa56b5e1294bd92792d5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fsevents@2.3.3",
+      "name": "fsevents",
+      "version": "2.3.3",
+      "purl": "pkg:npm/fsevents@2.3.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "true"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e71a037d7f9f2fb7da0139da82658fa5b16dc21fd1efb5a630caaa1c64bae42defbc1d181eb805f81d58999df8e35b4c8f99fade4d36d765cda09c339617df43"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/glob-parent@6.0.2",
+      "name": "glob-parent",
+      "version": "6.0.2",
+      "purl": "pkg:npm/glob-parent@6.0.2",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5f1c08f043a1550816a7a8832feddbd2bf3a7f877a017eb3494e791df078c9d084b972d773915c61e3aefa79c67ed4b84c48eeff5d6bb782893d33206df9afe0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/globals@14.0.0",
+      "name": "globals",
+      "version": "14.0.0",
+      "purl": "pkg:npm/globals@14.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a1a846bee3064253f0fe2bc86018d54ab5807d62c17a4bb9b693c4d9f38f2e2f961df7c859bba1dad0a38724214c13cc7f913d8c3107e053a64d8818c1b2b0b5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/has-flag@4.0.0",
+      "name": "has-flag",
+      "version": "4.0.0",
+      "purl": "pkg:npm/has-flag@4.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1329094ff4352a34d672da698080207d23b4b4a56e6548e180caf5ee4a93ba6325e807efdc421295e53ba99533a170c54c01d30c2e0d3a81bf67153712f94c3d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ignore@7.0.17",
+      "name": "ignore",
+      "version": "7.0.17",
+      "purl": "pkg:npm/ignore@7.0.17",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d1cdf37014655a670a85c21059c9339189dc251bf91c707c3b7db03bf15c58bf030d758326088417a497f5385b4efe61fde67ec492be56f0e38d0f9c409869dd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ignore@5.3.2",
+      "name": "ignore",
+      "version": "5.3.2",
+      "purl": "pkg:npm/ignore@5.3.2",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "86c053354a904c3c245ad71d608da2d3a63f9d4044b0d10324a8d676280bbde832f240ee2404bcb91969924710a721172f467fa630f2e4706632344227682afa"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/import-fresh@3.3.1",
+      "name": "import-fresh",
+      "version": "3.3.1",
+      "purl": "pkg:npm/import-fresh@3.3.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4d1dca7eb4d94d82cf07a8d48dfc7a305f56716ac72fdb2ee5339b2b866462005d58a3ce1684a8408744b93b91f36a66b711f6b29586f61e9eb707ebd692c1a9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/imurmurhash@0.1.4",
+      "name": "imurmurhash",
+      "version": "0.1.4",
+      "purl": "pkg:npm/imurmurhash@0.1.4",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2665cc67ac2ebc398b88712697dca4cea3ba97015ba1fd061b822470668435d0910c398c5679f2eece47b0880709b6aad30d8cc8f843aa48535204b62d4d8f1c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/is-extglob@2.1.1",
+      "name": "is-extglob",
+      "version": "2.1.1",
+      "purl": "pkg:npm/is-extglob@2.1.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "49b29b00d90deb4dd58b88c466fe3d2de549327e321b0b1bcd9c28ac4a32122badb0dde725875b3b7eb37e1189e90103a4e6481640ed9eae494719af9778eca1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/is-glob@4.0.3",
+      "name": "is-glob",
+      "version": "4.0.3",
+      "purl": "pkg:npm/is-glob@4.0.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c5e9526b21c7dfa66013b6568658bba56df884d6cd97c3a3bf92959a4243e2105d0f7b61f137e4f6f61ab0b33e99758e6611648197f184b4a7af046be1e9524a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/isexe@2.0.0",
+      "name": "isexe",
+      "version": "2.0.0",
+      "purl": "pkg:npm/isexe@2.0.0",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "447c4c2e9f659ca1c61d19e0f5016144231b600715a67ebdb2648672addfdfac638155564e18f8aaa2db4cb96aed2b23f01f9f210d44b8210623694ab3241e23"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/js-yaml@4.3.2",
+      "name": "js-yaml",
+      "version": "4.3.2",
+      "purl": "pkg:npm/js-yaml@4.3.2",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "48534ebd227e0e07fff409fdd38631f828129483c2908a5aa38aa8e7596979edb94c845e8dd1f7ae1478119306a0dc77fd33f73bec335ae893165e2ca9b96dcc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/json-buffer@3.0.1",
+      "name": "json-buffer",
+      "version": "3.0.1",
+      "purl": "pkg:npm/json-buffer@3.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e1b57905f4769aa7d04c99be579b4f3dd7fe669ba1888bd3b8007983c91cad7399a534ff430c15456072c17d68cebea512e3dd6c7c70689966f46ea6236b1f49"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/json-schema-traverse@0.4.1",
+      "name": "json-schema-traverse",
+      "version": "0.4.1",
+      "purl": "pkg:npm/json-schema-traverse@0.4.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c5b6c21f9742614e53f0b704861ba1ec727cf075ee5b7aac237634cce64529f6441dca5688753f271ce4eb6f41aec69bfe63221d0b62f7030ffbce3944f7b756"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/json-stable-stringify-without-jsonify@1.0.1",
+      "name": "json-stable-stringify-without-jsonify",
+      "version": "1.0.1",
+      "purl": "pkg:npm/json-stable-stringify-without-jsonify@1.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "05d6e8cbe97bb40dce196e858f21475a43f92ee0728f54e4df72e3caad1ac72cdd93dfff2528b6bb77cfd504a677528dc2ae9538a606940bbcec28ac562afa3f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/keyv@4.5.4",
+      "name": "keyv",
+      "version": "4.5.4",
+      "purl": "pkg:npm/keyv@4.5.4",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a3154790747f1097f608d5e75b144b5ba9a0ec9c82094706d03b441a62f672d528d4f3538a7d4f52297eafffb8af93295600bf7e7d648ecc7b9a34ae8caa88a7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/levn@0.4.1",
+      "name": "levn",
+      "version": "0.4.1",
+      "purl": "pkg:npm/levn@0.4.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f9b4f6b87e04e4b184ee1fe7ddebdc4bfb109495c2a48a7aca6f0e589e5e57afbaec3b2a97f2da693eea24102ddabcdfa1aff94011818710e2c7574cb7691029"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/locate-path@6.0.0",
+      "name": "locate-path",
+      "version": "6.0.0",
+      "purl": "pkg:npm/locate-path@6.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "88f64ae9e6236f146edee078fd667712c10830914ca80a28a65dd1fb3baad148dc026fcc3ba282c1e0e03df3f77a54f3b6828fdcab67547c539f63470520d553"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/lodash.merge@4.6.2",
+      "name": "lodash.merge",
+      "version": "4.6.2",
+      "purl": "pkg:npm/lodash.merge@4.6.2",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d0aa63a97455beb6320ac5f5b3047f5d32b4bdae9542440ce8c368ecfa96efb0728c086801103c11facfd4de3e2a52a3f184b46540ad453fd852e872603ba321"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/lucide-react@0.468.0",
+      "name": "lucide-react",
+      "version": "0.468.0",
+      "purl": "pkg:npm/lucide-react@0.468.0",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "false"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ea4a184619ccd8dd0619921d5f349e88dc20bafd60b7f1408d93a23e5efaae8062df12845dae1699fa71810c134cbe0a8a95e379fae77f7a15e08b18862e0914"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/minimatch@11.0.9",
+      "name": "minimatch",
+      "version": "11.0.9",
+      "purl": "pkg:npm/minimatch@11.0.9",
+      "licenses": [
+        {
+          "expression": "BlueOak-1.0.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2821647f28ea7ab3654acb6396120635720a64603fe8ee15e1196167e0ecafadb548f3f0d26ce5ca913d0fd64ea0f89579f1c80fe8fbfd7b8c325a9f0ff17ad1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/minimatch@3.1.5",
+      "name": "minimatch",
+      "version": "3.1.5",
+      "purl": "pkg:npm/minimatch@3.1.5",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5608d652c9e74fa9fe35493a799abbef37857695b62d60f33facc51ab09b1d789836e9790f3aa4d871d0e6e147d83356e576e9f3e8d5cda78db7de2cb04125e3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ms@2.1.3",
+      "name": "ms",
+      "version": "2.1.3",
+      "purl": "pkg:npm/ms@2.1.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e85973b9b4cb646dc9d9afcd542025784863ceae68c601f268253dc985ef70bb2fa1568726afece715c8ebf5d73fab73ed1f7100eb479d23bfb57b45dd645394"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/nanoid@3.3.20",
+      "name": "nanoid",
+      "version": "3.3.20",
+      "purl": "pkg:npm/nanoid@3.3.20",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b8a760d86dc63422909fd6f260ea716c6aab4f67c63b9291b7927ff1bde9a24f2b4faab119617a871332262118b407fe155c98b83f6145a0ea5f9b8f15827865"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/natural-compare@1.4.0",
+      "name": "natural-compare",
+      "version": "1.4.0",
+      "purl": "pkg:npm/natural-compare@1.4.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "396343f1e8b756d342f61ed5eb4a9f7f7495a1b1ebf7de824f0831b9b832418129836f7487d2746eec8408d3497b19059b9b0e6a38791b5d7a45803573c64c4b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/optionator@0.9.4",
+      "name": "optionator",
+      "version": "0.9.4",
+      "purl": "pkg:npm/optionator@0.9.4",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e88a50ee6294c5171934b20e6d1d21cfb971b1aa5248860d649c173c6785d264d5a862852178f50d070ca13db64b744e70bc98febcf43d669667d6b25a669df6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/p-limit@3.1.0",
+      "name": "p-limit",
+      "version": "3.1.0",
+      "purl": "pkg:npm/p-limit@3.1.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4d839a9ccdf01b0346b193767154d83c0af0e39e319d78f9aa6585d5b12801ce3e714fe897b19587ba1d7af8e9d4534776e1dcdca64c70576ec54e5773ab8945"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/p-locate@5.0.0",
+      "name": "p-locate",
+      "version": "5.0.0",
+      "purl": "pkg:npm/p-locate@5.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2da363b51594058fbecc1e6713f37071aa0cca548f93e4be647341d53cdd6cc24c9f2e9dca7a401aded7fed97f418ab74c8784ea7c47a696e8d8b1b29ab1b93f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/parent-module@1.0.1",
+      "name": "parent-module",
+      "version": "1.0.1",
+      "purl": "pkg:npm/parent-module@1.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "190d84591a5057cfe8f80c3c62ab5f6593df3515996246e2744f64e6ba65fe10b7bed1c705f1a6d887e2eaa595f9ca031a4ad42990311372e8b7991cb11961fa"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/path-exists@4.0.0",
+      "name": "path-exists",
+      "version": "4.0.0",
+      "purl": "pkg:npm/path-exists@4.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6a4f50cb943b8d86f65b071ecb9169be0d8aa0073f64884b48b392066466ca03ec1b091556dd1f65ad2aaed333fa6ead2530077d943c167981e0c1b82d6cbbff"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/path-key@3.1.1",
+      "name": "path-key",
+      "version": "3.1.1",
+      "purl": "pkg:npm/path-key@3.1.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a2399e374a9dfb2d23b3312da18e3caf43deab97703049089423aee90e5fe3595f92cc17b8ab58ae18284e92e7c887079b6e1486ac7ee53aa6d889d2c0b844e9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/picocolors@1.1.1",
+      "name": "picocolors",
+      "version": "1.1.1",
+      "purl": "pkg:npm/picocolors@1.1.1",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c5c787dac9e1b5be4cf658aa0ec984c39ea57b7efa993664117fe311bfd1c4d1727a036e97b78db250973fd1438ff2dcbb45fc284c8c71e3f69eda5a1eb0c454"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/picomatch@4.0.7",
+      "name": "picomatch",
+      "version": "4.0.7",
+      "purl": "pkg:npm/picomatch@4.0.7",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a9c26ef3c436216a89b030f9dbd24a31dc069bf76f2275b81ef427470887f49b62849bf318eb1c0ed1c4df1d6904a794393cac43c91598b9c9da426eef285c18"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/postcss@8.5.33",
+      "name": "postcss",
+      "version": "8.5.33",
+      "purl": "pkg:npm/postcss@8.5.33",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4551c453dfcfa751678ebfcca4026c668003ba408a85f222d793ae9c46221a4b489182e43d5bc2d6c8a85a89460d2ed7072313c7d9bf2066eba3426cd77ce19d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/prelude-ls@1.2.1",
+      "name": "prelude-ls",
+      "version": "1.2.1",
+      "purl": "pkg:npm/prelude-ls@1.2.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "be47033eb459a354192db9f944b18fa60fd698843ae6aa165a170629ffdbe5ea659246ab5f49bdcfca6909ab789a53aa52c5a9c8db9880edd5472ad81d2cd7e6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/prettier@3.10.1",
+      "name": "prettier",
+      "version": "3.10.1",
+      "purl": "pkg:npm/prettier@3.10.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ef4be9dd9518a0f9456c5f6e8937571d4502184229edde3eea9fbc0d86e49b68cfef1ff78bfa5a5d517a768a52237cddfc2122b6b64dd6b7388bce715a699796"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/punycode@2.3.1",
+      "name": "punycode",
+      "version": "2.3.1",
+      "purl": "pkg:npm/punycode@2.3.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "bd8b7b503d54f5683ad77f2c84bb4b3af740bbef03b02fe2945b44547707fb0c9d712a4d136d007d239db9fe8c91115a84be4563b5f5a14ee7295645b5fabc16"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/react@19.3.1",
+      "name": "react",
+      "version": "19.3.1",
+      "purl": "pkg:npm/react@19.3.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "false"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "40d85676dee7ae05565901b9f10b86b004778efdc76dee266f8bf3ef0d9cb271dabdc89926075ad423cd6a5745e9e571bfdd2e7778d45e92a51cbebd80edfccb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/react-dom@19.3.1",
+      "name": "react-dom",
+      "version": "19.3.1",
+      "purl": "pkg:npm/react-dom@19.3.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "false"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6346c0473e77961102d4d302012b34fe3f9f681ff3aaddd1f21a6f8357bcfbad59549e142f451d0b87016d77d931c22e86b7e07882d32def9978109abd03ed29"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/resolve-from@4.0.0",
+      "name": "resolve-from",
+      "version": "4.0.0",
+      "purl": "pkg:npm/resolve-from@4.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a5bfcc6265ecb40932b11171f2988d235b4614d408140def904dc6ab812e035745ea01e9ffebe066ab021896a9bf2f0ddd0fb8a3b170beab8f25c9d9ed1632e2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/rollup@4.68.8",
+      "name": "rollup",
+      "version": "4.68.8",
+      "purl": "pkg:npm/rollup@4.68.8",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "207c780de7931a1a003e47baa755a5834244405c90a194108c47b5883fa784411193b7a87872bdcf23a9549886739e19d4c0a023deab375b43ed3b6e6fc5f23c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/scheduler@0.28.0",
+      "name": "scheduler",
+      "version": "0.28.0",
+      "purl": "pkg:npm/scheduler@0.28.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "false"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8eea2b7c2988908c3cb53fa9e415d29ba3c98d017fc9c11898acb3511088b7f45a64884bf8fba56d0f58bb6cf51dd3890dda834e5c40d7ec4a0661d726c73303"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/semver@7.8.6",
+      "name": "semver",
+      "version": "7.8.6",
+      "purl": "pkg:npm/semver@7.8.6",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f65a52494e0c972de6aedaeec0bb3578b2bafa0cdbcea78117044d8c88c4fbd2ee0e959d61cb6b4254377a3d489608bb8249e9b134673e82cff03a421ea1c827"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/shebang-command@2.0.0",
+      "name": "shebang-command",
+      "version": "2.0.0",
+      "purl": "pkg:npm/shebang-command@2.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "907c6bdb366962d766acdd6a0e3aeb5ff675ad1d641bc0f1fa09292b51b87979af5ecc26704d614d6056614ce5ada630d7fc99a7a62e0d8efb62dbdb3747660c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/shebang-regex@3.0.0",
+      "name": "shebang-regex",
+      "version": "3.0.0",
+      "purl": "pkg:npm/shebang-regex@3.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "efef9d161b5cc77df9dee05aabc0c347836ec417ad0730bb6503a19934089c711de9b4ab5dd884cb30af1b4ed9e3851874b4a1594c97b7933fca1cfc7a471bd4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/source-map-js@1.2.4",
+      "name": "source-map-js",
+      "version": "1.2.4",
+      "purl": "pkg:npm/source-map-js@1.2.4",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "27b66332f1ddf4ed5f713ff9574f5059a69297605b5b1dc5e8ed3cb2975ef3635a99ff540741b145520f88d6d5b1d2a4a22cc7892a53a1da37be9d9b032f7530"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/strip-json-comments@3.1.1",
+      "name": "strip-json-comments",
+      "version": "3.1.1",
+      "purl": "pkg:npm/strip-json-comments@3.1.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e9f3dcf91e22870a8fe8dfda22fd9fd60307f25395b56407a2a0b8c8aea8483555a1cba602c7c2aa39179ea89832198cc12fe61072e9ed57a196ddea97a9448a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/supports-color@7.2.0",
+      "name": "supports-color",
+      "version": "7.2.0",
+      "purl": "pkg:npm/supports-color@7.2.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "aa9080bd197db2db8e1ef78ab27ec79dc251befe74d6a21a70acd094effe2f0c5cf7ed2adb02f2bf80dfbedf34fc33e7da9a8e06c25d0e2a205c647df8ebf047"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/tinyglobby@0.2.17",
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "purl": "pkg:npm/tinyglobby@0.2.17",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c1747f758a5ca8a99f5a911d66388a24ec023459dd0f40cc9eb5bf7188d51adb449017d581c2c51e836b963e3b9a339589cf72c8dbbae5a96c805e0d4324dada"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ts-api-utils@2.5.0",
+      "name": "ts-api-utils",
+      "version": "2.5.0",
+      "purl": "pkg:npm/ts-api-utils@2.5.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "389fe26f184f96aacc33452234727fd02290928285db8dff0049a996ddeaa518245bc546ec87ce4b8d61ed5f138c84ea741c87ceb8dc4bfdac8becb894887c34"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/type-check@0.4.0",
+      "name": "type-check",
+      "version": "0.4.0",
+      "purl": "pkg:npm/type-check@0.4.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5e5794a1cf6ec065ea8d6c176944d9026ccc705679f39f10036befc7552be7121c8b15c83fef0b9c50e0469954df4bacead7aa765b2415fbbe69ee0aefd3a87b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/typescript@5.8.3",
+      "name": "typescript",
+      "version": "5.8.3",
+      "purl": "pkg:npm/typescript@5.8.3",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a757625ba4ea2fd2f4ee7371bd130cee130cc387395cea3fd626cbe1a0081a6480b7db254c4d57830e4a5aea1fdae4cebc283d058ed9462f86685fbbb1f80f79"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/typescript-eslint@8.74.0",
+      "name": "typescript-eslint",
+      "version": "8.74.0",
+      "purl": "pkg:npm/typescript-eslint@8.74.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3ac59096c79db756696577d964c34ade6e12a1038d145732e21fee4739ec09e45f56e122737821e0a194b36a49279a34263d09afb91e50740637536cf5a0f0ed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/uri-js@4.4.1",
+      "name": "uri-js",
+      "version": "4.4.1",
+      "purl": "pkg:npm/uri-js@4.4.1",
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "eeb294cb2df7435c9cf7ca50d430262edc17d74f45ed321f5a55b561da3c5a5d628b549e1e279e8741c77cf78bd9f3172bacf4b3c79c2acf5fac2b8b26f9dd06"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/vite@6.4.6",
+      "name": "vite",
+      "version": "6.4.6",
+      "purl": "pkg:npm/vite@6.4.6",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "46db2b680c041baf2274e03a8943a82293a57122913a77fcd79688abda874d2ac33692e806b05ad76b2ec9f70477caa7d31c0e5502356219b519b9938c5eb4d0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/which@2.0.2",
+      "name": "which",
+      "version": "2.0.2",
+      "purl": "pkg:npm/which@2.0.2",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "04b2374e5d535b73ef97bd25df2ab763ae22f9ac29c17aac181616924a8cb676d782b303fb28fbae15b492e103c7325a6171a3116e6881aa4a34c10a34c8e26c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/word-wrap@1.2.5",
+      "name": "word-wrap",
+      "version": "1.2.5",
+      "purl": "pkg:npm/word-wrap@1.2.5",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "04ddb607979a30c23d50cb63ac677983978260fa423c3532d052576d8b1a4f9cd8c6314e7244b9dd2403137a56915a16a475d56f706b61c10de13c1ae7907970"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/yocto-queue@0.1.0",
+      "name": "yocto-queue",
+      "version": "0.1.0",
+      "purl": "pkg:npm/yocto-queue@0.1.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gitdesk:development-dependency",
+          "value": "true"
+        },
+        {
+          "name": "gitdesk:optional-platform-dependency",
+          "value": "false"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ad592cbec9cd09d27fa2119ceb180fc3237c7a1782c6c88b33c9b1b84fedfe6395a897b03ee3b59a22e94c74224604ca08b7b12f831e00555a82db3b1e6359d9"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:npm/gitdesk@0.1.0",
+      "dependsOn": [
+        "pkg:npm/%40esbuild/aix-ppc64@0.25.12",
+        "pkg:npm/%40esbuild/android-arm64@0.25.12",
+        "pkg:npm/%40esbuild/android-arm@0.25.12",
+        "pkg:npm/%40esbuild/android-x64@0.25.12",
+        "pkg:npm/%40esbuild/darwin-arm64@0.25.12",
+        "pkg:npm/%40esbuild/darwin-x64@0.25.12",
+        "pkg:npm/%40esbuild/freebsd-arm64@0.25.12",
+        "pkg:npm/%40esbuild/freebsd-x64@0.25.12",
+        "pkg:npm/%40esbuild/linux-arm64@0.25.12",
+        "pkg:npm/%40esbuild/linux-arm@0.25.12",
+        "pkg:npm/%40esbuild/linux-ia32@0.25.12",
+        "pkg:npm/%40esbuild/linux-loong64@0.25.12",
+        "pkg:npm/%40esbuild/linux-mips64el@0.25.12",
+        "pkg:npm/%40esbuild/linux-ppc64@0.25.12",
+        "pkg:npm/%40esbuild/linux-riscv64@0.25.12",
+        "pkg:npm/%40esbuild/linux-s390x@0.25.12",
+        "pkg:npm/%40esbuild/linux-x64@0.25.12",
+        "pkg:npm/%40esbuild/netbsd-arm64@0.25.12",
+        "pkg:npm/%40esbuild/netbsd-x64@0.25.12",
+        "pkg:npm/%40esbuild/openbsd-arm64@0.25.12",
+        "pkg:npm/%40esbuild/openbsd-x64@0.25.12",
+        "pkg:npm/%40esbuild/openharmony-arm64@0.25.12",
+        "pkg:npm/%40esbuild/sunos-x64@0.25.12",
+        "pkg:npm/%40esbuild/win32-arm64@0.25.12",
+        "pkg:npm/%40esbuild/win32-ia32@0.25.12",
+        "pkg:npm/%40esbuild/win32-x64@0.25.12",
+        "pkg:npm/%40eslint-community/eslint-utils@4.10.1",
+        "pkg:npm/%40eslint-community/regexpp@4.12.3",
+        "pkg:npm/%40eslint/config-array@0.21.2",
+        "pkg:npm/%40eslint/config-helpers@0.4.2",
+        "pkg:npm/%40eslint/core@0.17.0",
+        "pkg:npm/%40eslint/eslintrc@3.3.7",
+        "pkg:npm/%40eslint/js@9.39.5",
+        "pkg:npm/%40eslint/object-schema@2.1.7",
+        "pkg:npm/%40eslint/plugin-kit@0.4.1",
+        "pkg:npm/%40humanfs/core@0.19.2",
+        "pkg:npm/%40humanfs/node@0.16.8",
+        "pkg:npm/%40humanfs/types@0.15.0",
+        "pkg:npm/%40humanwhocodes/module-importer@1.0.1",
+        "pkg:npm/%40humanwhocodes/retry@0.4.3",
+        "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0",
+        "pkg:npm/%40rollup/rollup-android-arm-eabi@4.68.8",
+        "pkg:npm/%40rollup/rollup-android-arm64@4.68.8",
+        "pkg:npm/%40rollup/rollup-android-x64@4.68.8",
+        "pkg:npm/%40rollup/rollup-darwin-arm64@4.68.8",
+        "pkg:npm/%40rollup/rollup-darwin-x64@4.68.8",
+        "pkg:npm/%40rollup/rollup-freebsd-arm64@4.68.8",
+        "pkg:npm/%40rollup/rollup-freebsd-x64@4.68.8",
+        "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.68.8",
+        "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.68.8",
+        "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.68.8",
+        "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.68.8",
+        "pkg:npm/%40rollup/rollup-linux-loong64-gnu@4.68.8",
+        "pkg:npm/%40rollup/rollup-linux-loong64-musl@4.68.8",
+        "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.68.8",
+        "pkg:npm/%40rollup/rollup-linux-ppc64-musl@4.68.8",
+        "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.68.8",
+        "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.68.8",
+        "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.68.8",
+        "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.68.8",
+        "pkg:npm/%40rollup/rollup-linux-x64-musl@4.68.8",
+        "pkg:npm/%40rollup/rollup-openbsd-x64@4.68.8",
+        "pkg:npm/%40rollup/rollup-openharmony-arm64@4.68.8",
+        "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.68.8",
+        "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.68.8",
+        "pkg:npm/%40rollup/rollup-win32-x64-gnu@4.68.8",
+        "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.68.8",
+        "pkg:npm/%40tauri-apps/api@2.12.5",
+        "pkg:npm/%40tauri-apps/cli-darwin-arm64@2.12.6",
+        "pkg:npm/%40tauri-apps/cli-darwin-x64@2.12.6",
+        "pkg:npm/%40tauri-apps/cli-linux-arm-gnueabihf@2.12.6",
+        "pkg:npm/%40tauri-apps/cli-linux-arm64-gnu@2.12.6",
+        "pkg:npm/%40tauri-apps/cli-linux-arm64-musl@2.12.6",
+        "pkg:npm/%40tauri-apps/cli-linux-riscv64-gnu@2.12.6",
+        "pkg:npm/%40tauri-apps/cli-linux-x64-gnu@2.12.6",
+        "pkg:npm/%40tauri-apps/cli-linux-x64-musl@2.12.6",
+        "pkg:npm/%40tauri-apps/cli-win32-arm64-msvc@2.12.6",
+        "pkg:npm/%40tauri-apps/cli-win32-ia32-msvc@2.12.6",
+        "pkg:npm/%40tauri-apps/cli-win32-x64-msvc@2.12.6",
+        "pkg:npm/%40tauri-apps/cli@2.12.6",
+        "pkg:npm/%40types/estree@1.0.11",
+        "pkg:npm/%40types/json-schema@7.0.15",
+        "pkg:npm/%40types/react-dom@19.3.0",
+        "pkg:npm/%40types/react@19.3.3",
+        "pkg:npm/%40typescript-eslint/eslint-plugin@8.74.0",
+        "pkg:npm/%40typescript-eslint/parser@8.74.0",
+        "pkg:npm/%40typescript-eslint/project-service@8.74.0",
+        "pkg:npm/%40typescript-eslint/scope-manager@8.74.0",
+        "pkg:npm/%40typescript-eslint/tsconfig-utils@8.74.0",
+        "pkg:npm/%40typescript-eslint/type-utils@8.74.0",
+        "pkg:npm/%40typescript-eslint/types@8.74.0",
+        "pkg:npm/%40typescript-eslint/typescript-estree@8.74.0",
+        "pkg:npm/%40typescript-eslint/utils@8.74.0",
+        "pkg:npm/%40typescript-eslint/visitor-keys@8.74.0",
+        "pkg:npm/acorn-jsx@5.3.2",
+        "pkg:npm/acorn@8.19.0",
+        "pkg:npm/ajv@6.15.0",
+        "pkg:npm/ansi-styles@4.3.0",
+        "pkg:npm/argparse@2.0.1",
+        "pkg:npm/balanced-match@1.0.2",
+        "pkg:npm/balanced-match@4.0.4",
+        "pkg:npm/brace-expansion@1.1.22",
+        "pkg:npm/brace-expansion@5.1.0",
+        "pkg:npm/callsites@3.1.0",
+        "pkg:npm/chalk@4.1.2",
+        "pkg:npm/color-convert@2.0.1",
+        "pkg:npm/color-name@1.1.4",
+        "pkg:npm/concat-map@0.0.1",
+        "pkg:npm/cross-spawn@7.0.6",
+        "pkg:npm/csstype@3.2.4",
+        "pkg:npm/debug@4.4.3",
+        "pkg:npm/deep-is@0.1.4",
+        "pkg:npm/esbuild@0.25.12",
+        "pkg:npm/escape-string-regexp@4.0.0",
+        "pkg:npm/eslint-scope@8.4.0",
+        "pkg:npm/eslint-visitor-keys@3.4.3",
+        "pkg:npm/eslint-visitor-keys@4.2.1",
+        "pkg:npm/eslint-visitor-keys@5.0.1",
+        "pkg:npm/eslint@9.39.5",
+        "pkg:npm/espree@10.4.0",
+        "pkg:npm/esquery@1.7.0",
+        "pkg:npm/esrecurse@4.3.0",
+        "pkg:npm/estraverse@5.3.0",
+        "pkg:npm/esutils@2.0.3",
+        "pkg:npm/fast-deep-equal@3.1.3",
+        "pkg:npm/fast-json-stable-stringify@2.1.0",
+        "pkg:npm/fast-levenshtein@2.0.6",
+        "pkg:npm/fdir@6.5.0",
+        "pkg:npm/file-entry-cache@8.0.0",
+        "pkg:npm/find-up@5.0.0",
+        "pkg:npm/flat-cache@4.0.1",
+        "pkg:npm/flatted@3.4.4",
+        "pkg:npm/fsevents@2.3.3",
+        "pkg:npm/glob-parent@6.0.2",
+        "pkg:npm/globals@14.0.0",
+        "pkg:npm/has-flag@4.0.0",
+        "pkg:npm/ignore@5.3.2",
+        "pkg:npm/ignore@7.0.17",
+        "pkg:npm/import-fresh@3.3.1",
+        "pkg:npm/imurmurhash@0.1.4",
+        "pkg:npm/is-extglob@2.1.1",
+        "pkg:npm/is-glob@4.0.3",
+        "pkg:npm/isexe@2.0.0",
+        "pkg:npm/js-yaml@4.3.2",
+        "pkg:npm/json-buffer@3.0.1",
+        "pkg:npm/json-schema-traverse@0.4.1",
+        "pkg:npm/json-stable-stringify-without-jsonify@1.0.1",
+        "pkg:npm/keyv@4.5.4",
+        "pkg:npm/levn@0.4.1",
+        "pkg:npm/locate-path@6.0.0",
+        "pkg:npm/lodash.merge@4.6.2",
+        "pkg:npm/lucide-react@0.468.0",
+        "pkg:npm/minimatch@11.0.9",
+        "pkg:npm/minimatch@3.1.5",
+        "pkg:npm/ms@2.1.3",
+        "pkg:npm/nanoid@3.3.20",
+        "pkg:npm/natural-compare@1.4.0",
+        "pkg:npm/optionator@0.9.4",
+        "pkg:npm/p-limit@3.1.0",
+        "pkg:npm/p-locate@5.0.0",
+        "pkg:npm/parent-module@1.0.1",
+        "pkg:npm/path-exists@4.0.0",
+        "pkg:npm/path-key@3.1.1",
+        "pkg:npm/picocolors@1.1.1",
+        "pkg:npm/picomatch@4.0.7",
+        "pkg:npm/postcss@8.5.33",
+        "pkg:npm/prelude-ls@1.2.1",
+        "pkg:npm/prettier@3.10.1",
+        "pkg:npm/punycode@2.3.1",
+        "pkg:npm/react-dom@19.3.1",
+        "pkg:npm/react@19.3.1",
+        "pkg:npm/resolve-from@4.0.0",
+        "pkg:npm/rollup@4.68.8",
+        "pkg:npm/scheduler@0.28.0",
+        "pkg:npm/semver@7.8.6",
+        "pkg:npm/shebang-command@2.0.0",
+        "pkg:npm/shebang-regex@3.0.0",
+        "pkg:npm/source-map-js@1.2.4",
+        "pkg:npm/strip-json-comments@3.1.1",
+        "pkg:npm/supports-color@7.2.0",
+        "pkg:npm/tinyglobby@0.2.17",
+        "pkg:npm/ts-api-utils@2.5.0",
+        "pkg:npm/type-check@0.4.0",
+        "pkg:npm/typescript-eslint@8.74.0",
+        "pkg:npm/typescript@5.8.3",
+        "pkg:npm/uri-js@4.4.1",
+        "pkg:npm/vite@6.4.6",
+        "pkg:npm/which@2.0.2",
+        "pkg:npm/word-wrap@1.2.5",
+        "pkg:npm/yocto-queue@0.1.0"
+      ]
+    }
+  ]
+}

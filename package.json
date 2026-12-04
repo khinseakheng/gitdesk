@@ -1,0 +1,48 @@
+{
+  "name": "gitdesk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 1420 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests/*.mjs scripts",
+    "format": "prettier --write src public/*.js tests/*.mjs scripts *.json *.ts *.js index.html",
+    "format:check": "prettier --check src public/*.js tests/*.mjs scripts *.json *.ts *.js index.html",
+    "check": "npm run format:check && npm run lint && npm run build",
+    "check:core": "cargo fmt --manifest-path src-tauri/core/Cargo.toml --check && cargo clippy --manifest-path src-tauri/core/Cargo.toml --offline --all-targets -- -D warnings && cargo test --manifest-path src-tauri/core/Cargo.toml --offline && cargo build --manifest-path src-tauri/core/Cargo.toml --offline",
+    "check:desktop": "cargo fmt --manifest-path src-tauri/Cargo.toml --check && cargo check --manifest-path src-tauri/Cargo.toml --locked && cargo clippy --manifest-path src-tauri/Cargo.toml --locked -- -D warnings",
+    "test:ui": "node tests/ui.mjs",
+    "desktop": "node scripts/desktop.mjs dev",
+    "desktop:build": "node scripts/desktop.mjs build",
+    "test:storage": "python3 tests/storage.py",
+    "test:operations": "node tests/operations.mjs",
+    "test:session": "node tests/session.mjs",
+    "test:preferences": "node tests/preferences.mjs && python3 tests/preferences_storage.py",
+    "check:registry": "python3 scripts/generate-preferences.py --check",
+    "test:activity": "python3 tests/activity_storage.py && node tests/activity-timing.mjs",
+    "licenses:generate": "python3 scripts/native-inventory.py | node scripts/dependency-inventory.mjs",
+    "test:layout": "python3 tests/layout_storage.py",
+    "test:refs": "node tests/refs.mjs",
+    "test:status": "node tests/working-directory.mjs && node tests/status-refresh.mjs",
+    "test:commits": "node tests/commit-message.mjs",
+    "test:tags": "node tests/tag-details.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "https://registry.npmjs.org/@tauri-apps/api/-/api-2.12.5.tgz",
+    "react": "https://registry.npmjs.org/react/-/react-19.3.1.tgz",
+    "react-dom": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz",
+    "lucide-react": "https://registry.npmjs.org/lucide-react/-/lucide-react-0.468.0.tgz"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "https://registry.npmjs.org/@tauri-apps/cli/-/cli-2.12.6.tgz",
+    "@types/react": "https://registry.npmjs.org/@types/react/-/react-19.3.3.tgz",
+    "@types/react-dom": "https://registry.npmjs.org/@types/react-dom/-/react-dom-19.3.0.tgz",
+    "typescript": "https://registry.npmjs.org/typescript/-/typescript-5.8.3.tgz",
+    "vite": "https://registry.npmjs.org/vite/-/vite-6.4.6.tgz",
+    "eslint": "https://registry.npmjs.org/eslint/-/eslint-9.39.5.tgz",
+    "typescript-eslint": "https://registry.npmjs.org/typescript-eslint/-/typescript-eslint-8.74.0.tgz",
+    "prettier": "https://registry.npmjs.org/prettier/-/prettier-3.10.1.tgz"
+  }
+}

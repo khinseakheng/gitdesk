@@ -1,0 +1,15 @@
+PRAGMA journal_mode=WAL;
+PRAGMA foreign_keys=ON;
+BEGIN IMMEDIATE;
+CREATE TABLE IF NOT EXISTS repositories (
+  id INTEGER PRIMARY KEY,
+  path TEXT NOT NULL UNIQUE,
+  trusted INTEGER NOT NULL DEFAULT 0 CHECK (trusted IN (0,1)),
+  favorite INTEGER NOT NULL DEFAULT 0 CHECK (favorite IN (0,1)),
+  opened INTEGER NOT NULL DEFAULT 1 CHECK (opened IN (0,1)),
+  last_opened INTEGER NOT NULL DEFAULT (unixepoch())
+);
+CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS activity (id INTEGER PRIMARY KEY, repo_id INTEGER, kind TEXT NOT NULL, created_at INTEGER NOT NULL DEFAULT (unixepoch()));
+PRAGMA user_version=1;
+COMMIT;

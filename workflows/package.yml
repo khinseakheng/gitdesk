@@ -1,0 +1,60 @@
+name: Build reviewable desktop artifacts
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Development artifacts or signed release verification
+        required: true
+        default: development
+        type: choice
+        options: [development, release]
+permissions:
+  contents: read
+jobs:
+  package:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      GITDESK_PACKAGE_MODE: ${{ inputs.mode }}
+      APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
+      APPLE_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
+      APPLE_SIGNING_IDENTITY: ${{ secrets.APPLE_SIGNING_IDENTITY }}
+      APPLE_ID: ${{ secrets.APPLE_ID }}
+      APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      GITDESK_SIGNING_THUMBPRINT: ${{ secrets.GITDESK_SIGNING_THUMBPRINT }}
+      GITDESK_TIMESTAMP_URL: ${{ vars.GITDESK_TIMESTAMP_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev build-essential libssl-dev librsvg2-dev patchelf
+      - run: npm ci
+      - run: npm run check
+      - run: npm run check:core
+      - run: npm run check:desktop
+      - run: npm run licenses:generate
+      - run: node scripts/release-gate.mjs
+      - if: runner.os != 'Windows' || inputs.mode != 'release'
+        run: npm run desktop:build
+      - if: runner.os == 'Windows' && inputs.mode == 'release'
+        run: npm run desktop:build -- --config src-tauri/tauri.release.conf.json
+      # Upload for review only. This workflow never publishes a GitHub release or updater manifest.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gitdesk-${{ runner.os }}-${{ inputs.mode }}
+          path: |
+            src-tauri/target/release/bundle/
+            docs/artifacts/

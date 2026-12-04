@@ -1,0 +1,21 @@
+// Generated from settings.json. Do not edit.
+export type SettingKey =
+  | "appearance.mode"
+  | "appearance.lightPalette"
+  | "appearance.darkPalette"
+  | "appearance.scale"
+  | "appearance.motion"
+  | "git.defaultInitBranch"
+  | "git.executable"
+  | "network.mode"
+  | "network.proxy"
+  | "network.bypass"
+  | "network.caFile"
+  | "appearance.fontSize"
+  | "appearance.density"
+  | "appearance.avatar"
+  | "appearance.dateLocale"
+  | "appearance.dateFormat"
+  | "appearance.sidebar"
+  | "appearance.toolbar"
+  | "appearance.noticePosition";

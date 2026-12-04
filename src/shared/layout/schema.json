@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "defaults": {
+    "sidebarWidth": 230,
+    "inspectorWidth": 310,
+    "window": null,
+    "maximized": false
+  },
+  "limits": {
+    "sidebarMin": 190,
+    "sidebarMax": 340,
+    "inspectorMin": 260,
+    "inspectorMax": 460,
+    "windowMinWidth": 1024,
+    "windowMinHeight": 700,
+    "windowMax": 16384,
+    "coordinateMax": 1000000
+  }
+}
