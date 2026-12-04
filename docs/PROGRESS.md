@@ -1,5 +1,34 @@
 # Implementation progress
 
+## 2026-12-04 — macOS diff read notification loop
+
+Reproduced the continuing refresh with a native watcher regression test. Repeated status and working-diff reads generated kqueue NOTE_ATTRIB (0x08), invalidating handles and causing another read. The macOS subscription now omits attribute-only events. Content writes, atomic replacements and deletions retain immediate notification, while periodic status reads cover permission changes. Both native watcher tests pass, including repeated diff reads with no change event. This corrects the earlier presentation-only fix. Reviewed Apple kevent documentation. Tests use disposable repositories. Frontend, desktop formatting/typecheck/Clippy and Chrome UI checks passed. The running development app restarted with the updated watcher. Core aggregate still fails the pre-existing invalid UTF-8 filename fixture (23/24 hunk tests), after formatting, Clippy and 28 unit tests pass. Native visual acceptance remains pending. Logs are /tmp/gitdesk-watch-fix-{check,core,desktop,ui}.log.
+
+## 2026-12-04 — Diff background refresh presentation
+
+Kept the displayed diff visible when only an opaque handle changes during a background refresh. File, side and whitespace changes still show loading, and staging stays guarded by the current request. Monitor invalidation now requires a native backend notification. Frontend check and desktop check passed. Core check failed at the existing macOS invalid UTF-8 filename fixture (23/24 hunk tests passed). Chrome smoke passed before the final presentation edit. Actual native diff interaction screenshots remain pending. Next verify idle diff stability and external-edit refresh in the Mac app.
+
+## 2026-12-04 — Apple Silicon setup and E03 conflict reopening
+
+Prepared the macOS 26.2 development environment with Homebrew Node.js 22.23.5 and Rust 1.100.1, including Cargo, rustfmt and Clippy. Apple Command Line Tools, Git 2.43.0 and Chrome were already installed. Installed the npm lockfile with `npm ci` and fetched the locked Cargo dependencies for `aarch64-apple-darwin`. Existing Homebrew Python 3.13 with SQLite 3.54.1 runs the storage checks.
+
+The browser harness now finds installed Chrome and Chromium app bundles on macOS. The reopened-conflict fixture now starts an actual diverged merge and compares all three original index stages against Git after reopening. It also compares MERGE_HEAD against the original merge target and retains assertions for working bytes, the recovery ref and unrelated staged work. The detailed conflict scope and acceptance procedure are in [CONFLICTS.md](CONFLICTS.md).
+
+| Check | Result |
+| --- | --- |
+| `npm run check` | Passed formatting, lint, TypeScript and production build. Vite still warns about the main chunk exceeding 500 kB. An initial browser harness formatting failure was corrected. |
+| `npm run test:ui` | Passed on the Mac with the installed Chrome after the sandboxed launch exited early. Refreshed the actual welcome, native-access guard and preferences screenshots. |
+| `npm run check:desktop` | Passed Rust formatting, locked host typecheck and Clippy on Apple Silicon. |
+| `RUST_TEST_THREADS=1 npm run check:core` | Rust formatting, Clippy and 28 unit tests passed. The hunk suite passed 23/24. Creating an invalid UTF-8 filename failed with EPERM in the sandbox and EILSEQ outside it. This stopped the aggregate suite before the remaining suites and build. A separate offline core build passed. |
+| `cargo test --manifest-path src-tauri/core/Cargo.toml --offline --test repositories reopen_conflict` | Passed all three reopening tests with Homebrew Rust. |
+| Storage, preferences, activity, layout and registry checks | Passed with Homebrew Python and Rust. The system Python failed at SQLite's missing `unixepoch()`, and the registry check initially needed rustfmt. |
+
+The initial native launch compiled, ran, and created SQLite storage in an isolated profile. It reported a Tauri API/runtime version mismatch, so the pinned npm API is now 2.13.0 to match the native 2.13.0 runtime. Updated the frontend SBOM and dependency notice hash accordingly. The matching versions built and launched with the isolated profile on port 1421 after port 1420 was found in use. Accessibility and Screen Recording access were unavailable to the automation process. Native conflict-reopening interaction and screenshot evidence remain pending, so E03 stays in progress.
+
+Next: finish the native reopening workflow against a disposable repository, including restart and recovery-ref checks. Then begin the editable three-way result slice. The npm registry now reports Monaco 0.58.0, so the old Linux lookup failure no longer blocks discovery of the dependency.
+
+Reviewed the official [Tauri prerequisites](https://v2.tauri.app/start/prerequisites/), [branching and conflict workflow](https://help.gitkraken.com/gitkraken-desktop/branching-and-merging/) and [Git merge reference](https://git-scm.com/docs/git-merge). Temporary repositories were used for Git mutations. The full backlog is retained.
+
 ## 2026-12-04 — README refresh
 
 Replaced the scaffold-era README with the current project overview: graph/diff/staging/branch/remote/conflict capabilities, desktop versus browser access, development prerequisites, checked-in lockfiles, native and Windows NSIS build commands, validation scripts, privacy/trust boundaries, project structure and full-roadmap links. Removed obsolete claims that staging/history/remote actions are absent and that the desktop lockfile/native integration are missing. Complete parity and production readiness are explicitly not claimed; conflict reopening acceptance, editor/terminal/operation controls and platform verification remain unfinished. No application code, backlog status or user Git state was changed for this documentation update.
